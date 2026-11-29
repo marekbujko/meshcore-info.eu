@@ -69,6 +69,30 @@
       key: area_change_fr_max_unscoped
       commands:
         - set flood.max.unscoped 5
+- id: germany
+  country: DE
+  name: Germany
+  preset: eu-uk-narrow
+  source: https://api.meshcore.nz/api/v1/config
+  last_checked: "2026-11-29"
+- id: mecklenburg-vorpommern
+  short: de-mv
+  country: DE
+  name: Mecklenburg-Vorpommern
+  preset: eu-uk-narrow
+  group: de-mesh-mvp
+  source: https://t.me/mesh_mvp
+  last_checked: "2026-11-29"
+  firmware: "1.10"
+  changes:
+    - device: repeater
+      key: area_change_de_mv_regions
+      commands:
+        - region put eu
+        - region put de eu
+        - region put de-mv de
+        - region put YOUR_CITY de-mv
+        - region save
 - id: hungary
   country: HU
   name: Hungary

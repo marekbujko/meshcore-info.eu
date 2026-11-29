@@ -592,6 +592,7 @@
   "area_change_path_hash": "Use a 2-byte path hash: it tells 65,536 repeaters apart instead of 256.",
   "area_change_loop": "Drop flood packets that loop back through your repeater. A repeater set up with 1.18 or later already does this.",
   "area_change_dutycycle": "Limit your repeater to 10% airtime.",
+  "area_change_de_mv_regions": "Add the regions your repeater serves, each inside the one above it: Europe, Germany, Mecklenburg-Vorpommern and your town.",
   "area_change_fr_regions": "Add the regions your repeater serves, each inside the one above it: Europe, France and your region. France becomes the default and the home region.",
   "area_change_agc_reset": "Reset the radio's automatic gain control every 4 seconds.",
   "area_change_multi_acks": "Send an extra copy of each acknowledgement, to improve delivery on weak links.",
