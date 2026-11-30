@@ -4,14 +4,18 @@
 //   overlay (a page that opens with a full-width hero under the floating header, as the home does),
 //   live (the page's hero strip takes live numbers, so web/js/live-strip.js is loaded),
 //   langs (the languages the page exists in, for hreflang and the language menu),
-//   enSource (whether an English page exists; it is the x-default), noAlternates (404 pages).
+//   enSource (whether an English page exists; it is the x-default), noAlternates (404 pages),
+//   name (the page's title without the site name, for the structured data; taken from title when left out),
+//   crumbs ([{ name, path }] from the home down to the page, for the breadcrumb in the structured data),
+//   published (the date of a news post).
 import { existsSync } from 'node:fs';
-import { BASE_URL, LANGUAGES, REGIONAL, ROOT, languageOf, t } from '../lib/site.mjs';
+import { BASE_URL, LANGUAGES, LANG_KEYS, REGIONAL, ROOT, languageOf, t } from '../lib/site.mjs';
 import { shellTop, shellBottom } from '../lib/shell.mjs';
+import { structuredData, jsonLd } from '../lib/structured-data.mjs';
 
 // The languages written in Cyrillic: their pages draw with those faces too, so these are fetched early as well.
 const CYRILLIC = ['bg', 'uk'];
-const { lang, title, description, path = '', langs = [lang], enSource = true, noAlternates = false, home = false, overlay = false, live = false } = Astro.props;
+const { lang, title, description, path = '', langs = [lang], enSource = true, noAlternates = false, home = false, overlay = false, live = false, name, crumbs = [], published } = Astro.props;
 const locale = languageOf(lang).locale;
 const href = (l) => `/${l}/${path ? path + '/' : ''}`;
 const abs = (p) => new URL(p, BASE_URL).href;
@@ -21,6 +25,11 @@ const opts = { lang, alternates, path: noAlternates ? null : path };
 const cardName = path ? path.replace(/\//g, '-') : 'home';
 const card = abs(`/media/og/${existsSync(`${ROOT}web/media/og/${cardName}.jpg`) ? cardName : 'home'}.jpg`);
 const pageDescription = description || t(lang, 'site_description');
+// The structured data of the page; a 404 page has none.
+const schema = noAlternates ? null : jsonLd(structuredData({
+  lang, path, name: name || title.replace(/\s*\|\s*meshcore-info\.eu$/, ''), description: pageDescription, image: card,
+  langs: LANG_KEYS, crumbs, published,
+}));
 // The language menu holds every other language; the note counts them.
 const others = (l) => t(l, 'lang_nudge_others').replace('{count}', String(LANGUAGES.length - 1));
 // A regional language other than the page's, with the same page in it where it exists.
@@ -70,6 +79,7 @@ const regional = REGIONAL.filter((r) => r.id !== lang).map((r) => ({ ...r, ...la
   {!noAlternates && <link rel="canonical" href={abs(href(lang))}>}
   {!noAlternates && alternates.map((a) => <link rel="alternate" hreflang={languageOf(a.lang).locale} href={abs(a.href)}>)}
   {!noAlternates && enSource && <link rel="alternate" hreflang="x-default" href={abs(href('en'))}>}
+  {schema && <script is:inline type="application/ld+json" set:html={schema}></script>}
 </head>
 <body data-shell="static" data-brand="meshcore-info" data-mode="live" data-header={home || overlay ? 'overlay' : undefined} data-copy-label={t(lang, 'copy')} data-copied-label={t(lang, 'copied')}>
   <a class="skip-link" href="#main">{t(lang, 'skip_to_content')}</a>

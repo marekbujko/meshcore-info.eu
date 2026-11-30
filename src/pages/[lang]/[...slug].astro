@@ -43,6 +43,15 @@ const iso = (date) => date.toISOString().slice(0, 10);
 const SITE = 'meshcore-info.eu';
 // The eyebrow is set in capitals, which turns 500 mW into 500 MW: units keep their case.
 const UNIT = /\b(mW|[kMG]Hz|dB[mid]?)\b/;
+// The breadcrumb for the structured data: the home, each parent page that exists in this language, the page.
+const crumbsFor = (slug, lang, name, pages = []) => {
+  const parts = slug.split('/');
+  const parents = parts.slice(0, -1).map((_, i) => parts.slice(0, i + 1).join('/'))
+    .map((p) => pages.find((x) => x.lang === lang && x.slug === p))
+    .filter(Boolean)
+    .map((x) => ({ name: x.entry.data.title, path: x.slug }));
+  return [{ name: SITE, path: '' }, ...parents, { name, path: slug }];
+};
 if (planned) {
   lang = Astro.props.lang;
   slug = planned.path;
@@ -77,7 +86,8 @@ const toc = sections.length >= 4 ? sections : null;
   <Home lang={lang} news={newsFor(pages, lang)} localize={(href) => localize(href, lang)} />
 </Base>
 ) : planned ? (
-<Base lang={lang} title={title} path={slug} langs={LANG_KEYS} overlay={hero} live={hero && stripFor(slug, lang)?.live}>
+<Base lang={lang} title={title} path={slug} langs={LANG_KEYS} overlay={hero} live={hero && stripFor(slug, lang)?.live}
+  name={menuText(planned.label, lang)} crumbs={crumbsFor(slug, lang, menuText(planned.label, lang))}>
   {hero && (
     <section class="xhero page-xhero" aria-labelledby="page-title">
       <img class="for-dark" src={`/media/${hero}-sepia.webp`} alt="" width="1600" height="1100" decoding="async" />
@@ -111,7 +121,8 @@ const toc = sections.length >= 4 ? sections : null;
   </div>
 </Base>
 ) : (
-<Base lang={lang} title={title} description={d.description} path={slug} langs={langs} enSource={langs.includes('en')} overlay={hero} live={hero && stripFor(slug, lang)?.live}>
+<Base lang={lang} title={title} description={d.description} path={slug} langs={langs} enSource={langs.includes('en')} overlay={hero} live={hero && stripFor(slug, lang)?.live}
+  name={d.title} crumbs={crumbsFor(slug, lang, d.title, pages)} published={slug.startsWith('blog/') ? d.date : undefined}>
   {hero && (
     <section class="xhero page-xhero" aria-labelledby="page-title">
       <img class="for-dark" src={`/media/${hero}-sepia.webp`} alt="" width="1600" height="1100" decoding="async" />
