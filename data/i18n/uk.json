@@ -3,13 +3,163 @@
     "language": "uk",
     "name": "Українська",
     "managed_by": "community",
-    "updated": "2026-11-26"
+    "updated": "2026-11-30"
   },
   "site_tagline": {
     "value": "Автономний обмін повідомленнями по всій Європі",
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "fd77fd37"
+  },
+  "meta_title.home": {
+    "value": "MeshCore в Європі: налаштування, посібники, групи",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "3262add3"
+  },
+  "meta_title.about": {
+    "value": "Що таке MeshCore? Обмін повідомленнями через LoRa без мережі",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "f31fb882"
+  },
+  "meta_title.community": {
+    "value": "Місцеві групи MeshCore в Європі",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "a1542340"
+  },
+  "meta_title.devices": {
+    "value": "Пристрої MeshCore для Європи (868 MHz)",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "32e3a573"
+  },
+  "meta_title.firmware": {
+    "value": "Прошивка MeshCore: прошивання, консоль, релізи",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "be1b1e4b"
+  },
+  "meta_title.firmware-changelog": {
+    "value": "Релізи та оновлення прошивки MeshCore",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "d973af86"
+  },
+  "meta_title.firmware-console": {
+    "value": "Послідовна консоль MeshCore у твоєму браузері",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "0607d479"
+  },
+  "meta_title.firmware-flasher": {
+    "value": "Веб-прошивальник MeshCore для ESP32 і nRF52",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "3d1b4026"
+  },
+  "meta_title.get-started": {
+    "value": "Початок роботи з MeshCore: посібник із налаштування",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "dde44c7a"
+  },
+  "meta_title.guides": {
+    "value": "Посібники MeshCore для Європи",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "a4854c2c"
+  },
+  "meta_title.guides-antenna": {
+    "value": "Посібник з антен MeshCore для 868 MHz",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "779409b6"
+  },
+  "meta_title.guides-channels": {
+    "value": "Список каналів MeshCore за країнами",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "d5a2f78b"
+  },
+  "meta_title.guides-cli": {
+    "value": "Команди CLI MeshCore для ретрансляторів",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "feefe939"
+  },
+  "meta_title.guides-filter": {
+    "value": "Фільтр пакетів для ретрансляторів MeshCore",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "55cabf10"
+  },
+  "meta_title.guides-keygen": {
+    "value": "Генератор ключів MeshCore із префіксом",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "5a82ba85"
+  },
+  "meta_title.guides-mctomqtt": {
+    "value": "Конфігурація мосту MeshCore до MQTT",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "6a5078d8"
+  },
+  "meta_title.guides-mqtt": {
+    "value": "Налаштування спостерігача MeshCore з MQTT",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "6203301b"
+  },
+  "meta_title.guides-repeater-checklist": {
+    "value": "Чекліст ретранслятора MeshCore",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "9116c988"
+  },
+  "meta_title.guides-resilient": {
+    "value": "Зупини flood і спам у мережі MeshCore",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "f3e7ef10"
+  },
+  "meta_title.guides-settings": {
+    "value": "Налаштування та пресет MeshCore за країнами",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "8a68984a"
+  },
+  "meta_title.map": {
+    "value": "Мапи MeshCore: покриття та активні вузли",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "66821f11"
+  },
+  "meta_title.meetings": {
+    "value": "Зустрічі MeshCore в Європі",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "1706057d"
+  },
+  "meta_title.network": {
+    "value": "Мережа та спостерігачі MeshCore в Європі",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "c08525af"
+  },
+  "meta_title.projects": {
+    "value": "Проєкти MeshCore: застосунки, інструменти, мости",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "c4f9b19d"
+  },
+  "meta_title.repeater-guide": {
+    "value": "Посібник із налаштування ретранслятора MeshCore",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "c9b8cb68"
   },
   "site_description": {
     "value": "Спільнотний посібник про MeshCore у Європі: перші кроки, обладнання, місцеві групи, карти покриття та ретранслятори. Некомерційний проєкт із відкритим кодом.",
@@ -2615,6 +2765,18 @@
     "_seeded": "2026-11-24",
     "_source": "f834cd04"
   },
+  "community.de-grafschaft-mesh.desc": {
+    "value": "Група будує відкриту мережу MeshCore в окрузі Графшафт-Бентгайм біля кордону з Нідерландами. Є канал #grafschaft-mesh, регіон grafschaft-bentheim і група в Signal.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "8be10e2e"
+  },
+  "community.de-mesh-mvp.desc": {
+    "value": "Група MeshCore і Meshtastic для Мекленбургу-Передньої Померанії з центром у Ростоку. Є канал #mv і група в Telegram.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "ef379b20"
+  },
   "community.ie-mayo-mesh.desc": {
     "value": "Група користувачів меш-радіо в графстві Мейо.",
     "_ai": true,
@@ -3269,6 +3431,12 @@
     "_seeded": "2026-11-21",
     "_source": "4901d59c"
   },
+  "project.gdfu.desc": {
+    "value": "Оновлює прошивку ретрансляторів nRF52840 по радіо, через окремий канал GFSK поруч із MeshCore. Складається з bootloader на ретрансляторі, проксі на ESP32 і вебзастосунку та застосунку для телефона. Тож ти стоїш біля проксі, а не лізеш до ретранслятора.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "e451f2ca"
+  },
   "project.meshcore-ninja.desc": {
     "value": "Каталог екосистеми MeshCore: регіональні мережі з їхніми радіоналаштуваннями, пристрої, збірки прошивки та програми. Також тут є корпуси для 3D-друку й список команд ретранслятора.",
     "_ai": true,
@@ -3509,6 +3677,12 @@
     "_seeded": "2026-11-02",
     "_source": "8877399e"
   },
+  "area_change_de_mv_regions": {
+    "value": "Додай регіони, які обслуговує твій ретранслятор, кожен усередині вищого: Europe, Germany, Mecklenburg-Vorpommern і твоє місто.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "69624918"
+  },
   "area_change_fr_regions": {
     "value": "Додай регіони, які обслуговує твій ретранслятор, кожен усередині вищого: Europe, France і твій регіон. France стає типовим і домашнім регіоном.",
     "_ai": true,
@@ -3634,6 +3808,300 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "6ec76c28"
+  },
+  "country_title": {
+    "value": "MeshCore {in_country}",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "1c21ac63"
+  },
+  "country_meta_title": {
+    "value": "MeshCore {in_country}: налаштування, канали, групи",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "dfe74cc5"
+  },
+  "country_description": {
+    "value": "Радіопресет MeshCore для країни {country}, її регіони та налаштування, які змінили місцеві групи, з командами. Далі канали, групи, мапи та зустрічі.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "a85878ca"
+  },
+  "country_lead": {
+    "value": "Налаштуй свій вузол як твої сусіди {in_country}, і ти чутимеш їх від початку. Потім приєднуйся до їхніх каналів і знайди групу, яка підтримує мережу поруч із тобою.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "1f3c86f1"
+  },
+  "country_settings_title": {
+    "value": "Налаштування",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "74a883a0"
+  },
+  "country_settings_none": {
+    "value": "У нас ще немає налаштувань для країни {country}. Запитай у місцевої групи нижче, який пресет вона використовує, або {link}.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "f2b4a804"
+  },
+  "country_settings_none_link": {
+    "value": "додай свою місцевість",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "39737a2b"
+  },
+  "country_settings_compare": {
+    "value": "Порівняй з іншими країнами на {link}.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "ed550c3f"
+  },
+  "country_channels_title": {
+    "value": "Канали",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "4c8906cf"
+  },
+  "country_groups_title": {
+    "value": "Місцеві групи",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "dff00c14"
+  },
+  "country_groups_none": {
+    "value": "Місцевої групи {in_country} у списку ще немає. Ти керуєш такою? {link}.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "ab69428a"
+  },
+  "country_maps_title": {
+    "value": "Мапи",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "119e66d1"
+  },
+  "country_maps_europe": {
+    "value": "Мапи всієї Європи",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "e57dcaf8"
+  },
+  "country_meetings_title": {
+    "value": "Зустрічі",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "bca705b6"
+  },
+  "country_meetings_none": {
+    "value": "Зустрічей {in_country} у списку ще немає.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "73bf66da"
+  },
+  "country_meetings_feed": {
+    "value": "Додай зустрічі {in_country} до свого календаря",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "a63ace7a"
+  },
+  "country_page_link": {
+    "value": "Усе про MeshCore {in_country}",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "5d4ddafb"
+  },
+  "in_country.at": {
+    "value": "в Австрії",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "d7ffd2bc"
+  },
+  "in_country.be": {
+    "value": "у Бельгії",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "6c69421c"
+  },
+  "in_country.bg": {
+    "value": "у Болгарії",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "caf05fd9"
+  },
+  "in_country.ch": {
+    "value": "у Швейцарії",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "be70e242"
+  },
+  "in_country.cy": {
+    "value": "на Кіпрі",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "a51a7041"
+  },
+  "in_country.cz": {
+    "value": "у Чехії",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "83a86d85"
+  },
+  "in_country.de": {
+    "value": "у Німеччині",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "5724b456"
+  },
+  "in_country.dk": {
+    "value": "у Данії",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "31ed8e55"
+  },
+  "in_country.ee": {
+    "value": "в Естонії",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "c73d4df1"
+  },
+  "in_country.es": {
+    "value": "в Іспанії",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "5ff05e2a"
+  },
+  "in_country.fi": {
+    "value": "у Фінляндії",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "de70eb69"
+  },
+  "in_country.fr": {
+    "value": "у Франції",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "5ecffb1e"
+  },
+  "in_country.gb": {
+    "value": "у Великій Британії",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "eedb6aea"
+  },
+  "in_country.gr": {
+    "value": "у Греції",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "d992ca2b"
+  },
+  "in_country.hr": {
+    "value": "у Хорватії",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7eeffd56"
+  },
+  "in_country.hu": {
+    "value": "в Угорщині",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "fc22b261"
+  },
+  "in_country.ie": {
+    "value": "в Ірландії",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "9d4f6c3e"
+  },
+  "in_country.it": {
+    "value": "в Італії",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "ab6de23e"
+  },
+  "in_country.lt": {
+    "value": "у Литві",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "e19f457f"
+  },
+  "in_country.lu": {
+    "value": "у Люксембурзі",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "496c45c1"
+  },
+  "in_country.lv": {
+    "value": "у Латвії",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "c1f302a5"
+  },
+  "in_country.mt": {
+    "value": "на Мальті",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "17e788fb"
+  },
+  "in_country.nl": {
+    "value": "у Нідерландах",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "11eac931"
+  },
+  "in_country.no": {
+    "value": "у Норвегії",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "bb64fcac"
+  },
+  "in_country.pl": {
+    "value": "у Польщі",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "16f54a2b"
+  },
+  "in_country.pt": {
+    "value": "у Португалії",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "2b8d267d"
+  },
+  "in_country.ro": {
+    "value": "у Румунії",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "d914463e"
+  },
+  "in_country.rs": {
+    "value": "у Сербії",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "0d0225cf"
+  },
+  "in_country.se": {
+    "value": "у Швеції",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "6316cd73"
+  },
+  "in_country.si": {
+    "value": "у Словенії",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "3cafe498"
+  },
+  "in_country.sk": {
+    "value": "у Словаччині",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "00f96b25"
+  },
+  "in_country.ua": {
+    "value": "в Україні",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "aaa14f38"
   },
   "area_link": {
     "value": "Посилання на цю місцевість",

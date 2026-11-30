@@ -3,13 +3,163 @@
     "language": "ga",
     "name": "Gaeilge",
     "managed_by": "community",
-    "updated": "2026-11-26"
+    "updated": "2026-11-30"
   },
   "site_tagline": {
     "value": "Teachtaireachtaí lasmuigh den eangach ar fud na hEorpa",
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "fd77fd37"
+  },
+  "meta_title.home": {
+    "value": "MeshCore san Eoraip: socruithe, treoracha, grúpaí",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "3262add3"
+  },
+  "meta_title.about": {
+    "value": "Cad é MeshCore? Teachtaireachtaí LoRa lasmuigh den eangach",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "f31fb882"
+  },
+  "meta_title.community": {
+    "value": "Grúpaí áitiúla MeshCore san Eoraip",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "a1542340"
+  },
+  "meta_title.devices": {
+    "value": "Gléasanna MeshCore don Eoraip (868 MHz)",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "32e3a573"
+  },
+  "meta_title.firmware": {
+    "value": "Dochtearraí MeshCore: splancadh, consól, eisiúintí",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "be1b1e4b"
+  },
+  "meta_title.firmware-changelog": {
+    "value": "Eisiúintí agus nuashonruithe dochtearraí MeshCore",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "d973af86"
+  },
+  "meta_title.firmware-console": {
+    "value": "Consól sraitheach MeshCore i do bhrabhsálaí",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "0607d479"
+  },
+  "meta_title.firmware-flasher": {
+    "value": "Splancaire gréasáin MeshCore do ESP32 agus nRF52",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "3d1b4026"
+  },
+  "meta_title.get-started": {
+    "value": "Tosaigh le MeshCore: treoir socraithe",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "dde44c7a"
+  },
+  "meta_title.guides": {
+    "value": "Treoracha MeshCore don Eoraip",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "a4854c2c"
+  },
+  "meta_title.guides-antenna": {
+    "value": "Treoir aeróige MeshCore do 868 MHz",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "779409b6"
+  },
+  "meta_title.guides-channels": {
+    "value": "Liosta cainéal MeshCore de réir tíre",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "d5a2f78b"
+  },
+  "meta_title.guides-cli": {
+    "value": "Orduithe CLI MeshCore d'athsheoltóirí",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "feefe939"
+  },
+  "meta_title.guides-filter": {
+    "value": "Scagaire paicéad d'athsheoltóirí MeshCore",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "55cabf10"
+  },
+  "meta_title.guides-keygen": {
+    "value": "Gineadóir eochracha MeshCore le réimír",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "5a82ba85"
+  },
+  "meta_title.guides-mctomqtt": {
+    "value": "Cumraíocht an droichid MeshCore go MQTT",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "6a5078d8"
+  },
+  "meta_title.guides-mqtt": {
+    "value": "Breathnóir MeshCore a shocrú le MQTT",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "6203301b"
+  },
+  "meta_title.guides-repeater-checklist": {
+    "value": "Seicliosta athsheoltóra MeshCore",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "9116c988"
+  },
+  "meta_title.guides-resilient": {
+    "value": "Stop tuilte agus turscar ar mhogalra MeshCore",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "f3e7ef10"
+  },
+  "meta_title.guides-settings": {
+    "value": "Socruithe agus réamhshocrú MeshCore de réir tíre",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "8a68984a"
+  },
+  "meta_title.map": {
+    "value": "Léarscáileanna MeshCore: clúdach agus nóid bheo",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "66821f11"
+  },
+  "meta_title.meetings": {
+    "value": "Cruinnithe MeshCore san Eoraip",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "1706057d"
+  },
+  "meta_title.network": {
+    "value": "Líonra agus breathnóirí MeshCore san Eoraip",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "c08525af"
+  },
+  "meta_title.projects": {
+    "value": "Tionscadail MeshCore: aipeanna, uirlisí, droichid",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "c4f9b19d"
+  },
+  "meta_title.repeater-guide": {
+    "value": "Treoir socraithe athsheoltóra MeshCore",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "c9b8cb68"
   },
   "site_description": {
     "value": "Treoir an phobail do MeshCore san Eoraip: tosú, crua-earraí, grúpaí áitiúla, léarscáileanna clúdaigh agus athsheoltóirí. Neamhthráchtálach agus foinse oscailte.",
@@ -2615,6 +2765,18 @@
     "_seeded": "2026-11-24",
     "_source": "f834cd04"
   },
+  "community.de-grafschaft-mesh.desc": {
+    "value": "Grúpa a thógann líonra oscailte MeshCore i gceantar Grafschaft Bentheim ar theorainn na hÍsiltíre, leis an gcainéal #grafschaft-mesh, an réigiún grafschaft-bentheim agus grúpa Signal.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "8be10e2e"
+  },
+  "community.de-mesh-mvp.desc": {
+    "value": "Grúpa MeshCore agus Meshtastic do Mecklenburg-Vorpommern, lonnaithe in Rostock, leis an gcainéal #mv agus grúpa Telegram.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "ef379b20"
+  },
   "community.ie-mayo-mesh.desc": {
     "value": "Grúpa úsáideoirí raidió mesh do Chontae Mhaigh Eo.",
     "_ai": true,
@@ -3269,6 +3431,12 @@
     "_seeded": "2026-11-21",
     "_source": "4901d59c"
   },
+  "project.gdfu.desc": {
+    "value": "Nuashonraíonn sé dochtearraí athsheoltóirí nRF52840 thar an raidió, ar nasc GFSK ar leith taobh le MeshCore. Tá bootloader ar an athsheoltóir, seachfhreastalaí ESP32 agus aip gréasáin agus fóin ann, mar sin fanann tú in aice an tseachfhreastalaí in ionad dreapadh chuig an athsheoltóir.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "e451f2ca"
+  },
   "project.meshcore-ninja.desc": {
     "value": "Catalóg d'éiceachóras MeshCore: líonraí réigiúnacha lena socruithe raidió, gléasanna, leaganacha dochtearraí agus bogearraí. Tá cásanna inphriontáilte 3D ann freisin agus liosta d'orduithe athsheoltóra.",
     "_ai": true,
@@ -3509,6 +3677,12 @@
     "_seeded": "2026-11-02",
     "_source": "8877399e"
   },
+  "area_change_de_mv_regions": {
+    "value": "Cuir leis na réigiúin a bhfreastalaíonn d'athsheoltóir orthu, gach ceann acu laistigh den cheann os a chionn: an Eoraip, an Ghearmáin, Mecklenburg-Vorpommern agus do bhaile.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "69624918"
+  },
   "area_change_fr_regions": {
     "value": "Cuir leis na réigiúin a bhfreastalaíonn d'athsheoltóir orthu, gach ceann acu laistigh den cheann os a chionn: Europe, France agus do réigiún féin. Is é France an réigiún réamhshocraithe agus an réigiún baile.",
     "_ai": true,
@@ -3634,6 +3808,300 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "6ec76c28"
+  },
+  "country_title": {
+    "value": "MeshCore {in_country}",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "1c21ac63"
+  },
+  "country_meta_title": {
+    "value": "MeshCore {in_country}: socruithe, cainéil, grúpaí",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "dfe74cc5"
+  },
+  "country_description": {
+    "value": "An réamhshocrú raidió MeshCore do {country}, a réigiúin agus na socruithe a d'athraigh grúpaí áitiúla, leis na horduithe. Ansin na cainéil, na grúpaí, na léarscáileanna agus na cruinnithe.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "a85878ca"
+  },
+  "country_lead": {
+    "value": "Socraigh do nód mar a rinne do chomharsana {in_country}, agus cloisfidh tú iad ón tús. Ansin téigh isteach ina gcainéil agus aimsigh an grúpa a ritheann an mogalra in aice leat.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "1f3c86f1"
+  },
+  "country_settings_title": {
+    "value": "Socruithe",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "74a883a0"
+  },
+  "country_settings_none": {
+    "value": "Níl socruithe againn do {country} fós. Fiafraigh de ghrúpa áitiúil thíos cén réamhshocrú a úsáideann siad, nó {link}.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "f2b4a804"
+  },
+  "country_settings_none_link": {
+    "value": "cuir do cheantar leis",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "39737a2b"
+  },
+  "country_settings_compare": {
+    "value": "Cuir i gcomparáid leis na tíortha eile ar {link}.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "ed550c3f"
+  },
+  "country_channels_title": {
+    "value": "Cainéil",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "4c8906cf"
+  },
+  "country_groups_title": {
+    "value": "Grúpaí áitiúla",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "dff00c14"
+  },
+  "country_groups_none": {
+    "value": "Níl aon ghrúpa áitiúil {in_country} liostaithe fós. An ritheann tú ceann? {link}.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "ab69428a"
+  },
+  "country_maps_title": {
+    "value": "Léarscáileanna",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "119e66d1"
+  },
+  "country_maps_europe": {
+    "value": "Léarscáileanna na hEorpa ar fad",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "e57dcaf8"
+  },
+  "country_meetings_title": {
+    "value": "Cruinnithe",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "bca705b6"
+  },
+  "country_meetings_none": {
+    "value": "Níl aon chruinniú {in_country} liostaithe fós.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "73bf66da"
+  },
+  "country_meetings_feed": {
+    "value": "Faigh na cruinnithe {in_country} i d'fhéilire",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "a63ace7a"
+  },
+  "country_page_link": {
+    "value": "Gach rud faoi MeshCore {in_country}",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "5d4ddafb"
+  },
+  "in_country.at": {
+    "value": "san Ostair",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "d7ffd2bc"
+  },
+  "in_country.be": {
+    "value": "sa Bheilg",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "6c69421c"
+  },
+  "in_country.bg": {
+    "value": "sa Bhulgáir",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "caf05fd9"
+  },
+  "in_country.ch": {
+    "value": "san Eilvéis",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "be70e242"
+  },
+  "in_country.cy": {
+    "value": "sa Chipir",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "a51a7041"
+  },
+  "in_country.cz": {
+    "value": "sa tSeicia",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "83a86d85"
+  },
+  "in_country.de": {
+    "value": "sa Ghearmáin",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "5724b456"
+  },
+  "in_country.dk": {
+    "value": "sa Danmhairg",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "31ed8e55"
+  },
+  "in_country.ee": {
+    "value": "san Eastóin",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "c73d4df1"
+  },
+  "in_country.es": {
+    "value": "sa Spáinn",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "5ff05e2a"
+  },
+  "in_country.fi": {
+    "value": "san Fhionlainn",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "de70eb69"
+  },
+  "in_country.fr": {
+    "value": "sa Fhrainc",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "5ecffb1e"
+  },
+  "in_country.gb": {
+    "value": "sa Ríocht Aontaithe",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "eedb6aea"
+  },
+  "in_country.gr": {
+    "value": "sa Ghréig",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "d992ca2b"
+  },
+  "in_country.hr": {
+    "value": "sa Chróit",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7eeffd56"
+  },
+  "in_country.hu": {
+    "value": "san Ungáir",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "fc22b261"
+  },
+  "in_country.ie": {
+    "value": "in Éirinn",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "9d4f6c3e"
+  },
+  "in_country.it": {
+    "value": "san Iodáil",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "ab6de23e"
+  },
+  "in_country.lt": {
+    "value": "sa Liotuáin",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "e19f457f"
+  },
+  "in_country.lu": {
+    "value": "i Lucsamburg",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "496c45c1"
+  },
+  "in_country.lv": {
+    "value": "sa Laitvia",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "c1f302a5"
+  },
+  "in_country.mt": {
+    "value": "i Málta",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "17e788fb"
+  },
+  "in_country.nl": {
+    "value": "san Ísiltír",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "11eac931"
+  },
+  "in_country.no": {
+    "value": "san Iorua",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "bb64fcac"
+  },
+  "in_country.pl": {
+    "value": "sa Pholainn",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "16f54a2b"
+  },
+  "in_country.pt": {
+    "value": "sa Phortaingéil",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "2b8d267d"
+  },
+  "in_country.ro": {
+    "value": "sa Rómáin",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "d914463e"
+  },
+  "in_country.rs": {
+    "value": "sa tSeirbia",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "0d0225cf"
+  },
+  "in_country.se": {
+    "value": "sa tSualainn",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "6316cd73"
+  },
+  "in_country.si": {
+    "value": "sa tSlóivéin",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "3cafe498"
+  },
+  "in_country.sk": {
+    "value": "sa tSlóvaic",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "00f96b25"
+  },
+  "in_country.ua": {
+    "value": "san Úcráin",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "aaa14f38"
   },
   "area_link": {
     "value": "Nasc chuig an gceantar seo",

@@ -3,13 +3,163 @@
     "language": "cy",
     "name": "Cymraeg",
     "managed_by": "community",
-    "updated": "2026-11-26"
+    "updated": "2026-11-30"
   },
   "site_tagline": {
     "value": "Negeseuon oddi ar y grid ledled Ewrop",
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "fd77fd37"
+  },
+  "meta_title.home": {
+    "value": "MeshCore yn Ewrop: gosodiadau, canllawiau, grwpiau",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "3262add3"
+  },
+  "meta_title.about": {
+    "value": "Beth yw MeshCore? Negeseua LoRa oddi ar y grid",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "f31fb882"
+  },
+  "meta_title.community": {
+    "value": "Grwpiau lleol MeshCore yn Ewrop",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "a1542340"
+  },
+  "meta_title.devices": {
+    "value": "Dyfeisiau MeshCore ar gyfer Ewrop (868 MHz)",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "32e3a573"
+  },
+  "meta_title.firmware": {
+    "value": "Cadarnwedd MeshCore: fflachio, consol, fersiynau",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "be1b1e4b"
+  },
+  "meta_title.firmware-changelog": {
+    "value": "Fersiynau a diweddariadau cadarnwedd MeshCore",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "d973af86"
+  },
+  "meta_title.firmware-console": {
+    "value": "Consol cyfresol MeshCore yn dy borwr",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "0607d479"
+  },
+  "meta_title.firmware-flasher": {
+    "value": "Fflachiwr gwe MeshCore ar gyfer ESP32 a nRF52",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "3d1b4026"
+  },
+  "meta_title.get-started": {
+    "value": "Dechrau gyda MeshCore: canllaw gosod",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "dde44c7a"
+  },
+  "meta_title.guides": {
+    "value": "Canllawiau MeshCore ar gyfer Ewrop",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "a4854c2c"
+  },
+  "meta_title.guides-antenna": {
+    "value": "Canllaw antena MeshCore ar gyfer 868 MHz",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "779409b6"
+  },
+  "meta_title.guides-channels": {
+    "value": "Rhestr sianeli MeshCore fesul gwlad",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "d5a2f78b"
+  },
+  "meta_title.guides-cli": {
+    "value": "Gorchmynion CLI MeshCore ar gyfer ailadroddyddion",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "feefe939"
+  },
+  "meta_title.guides-filter": {
+    "value": "Hidlydd pecynnau ar gyfer ailadroddyddion MeshCore",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "55cabf10"
+  },
+  "meta_title.guides-keygen": {
+    "value": "Generadur allweddi MeshCore gyda rhagddodiad",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "5a82ba85"
+  },
+  "meta_title.guides-mctomqtt": {
+    "value": "Ffurfweddu pont MeshCore i MQTT",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "6a5078d8"
+  },
+  "meta_title.guides-mqtt": {
+    "value": "Gosod arsylwr MeshCore gydag MQTT",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "6203301b"
+  },
+  "meta_title.guides-repeater-checklist": {
+    "value": "Rhestr wirio ailadroddydd MeshCore",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "9116c988"
+  },
+  "meta_title.guides-resilient": {
+    "value": "Atal gorlifau a sbam ar rwyll MeshCore",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "f3e7ef10"
+  },
+  "meta_title.guides-settings": {
+    "value": "Gosodiadau a rhagosodiad MeshCore fesul gwlad",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "8a68984a"
+  },
+  "meta_title.map": {
+    "value": "Mapiau MeshCore: darpariaeth a nodau byw",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "66821f11"
+  },
+  "meta_title.meetings": {
+    "value": "Cyfarfodydd MeshCore yn Ewrop",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "1706057d"
+  },
+  "meta_title.network": {
+    "value": "Rhwydwaith ac arsylwyr MeshCore yn Ewrop",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "c08525af"
+  },
+  "meta_title.projects": {
+    "value": "Prosiectau MeshCore: apiau, offer, pontydd",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "c4f9b19d"
+  },
+  "meta_title.repeater-guide": {
+    "value": "Canllaw gosod ailadroddydd MeshCore",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "c9b8cb68"
   },
   "site_description": {
     "value": "Y canllaw cymunedol i MeshCore yn Ewrop: dechrau arni, caledwedd, grwpiau lleol, mapiau darpariaeth ac ailadroddyddion. Anfasnachol a chod agored.",
@@ -2615,6 +2765,18 @@
     "_seeded": "2026-11-24",
     "_source": "f834cd04"
   },
+  "community.de-grafschaft-mesh.desc": {
+    "value": "Grŵp sy'n adeiladu rhwydwaith MeshCore agored yn ardal Grafschaft Bentheim ar y ffin â'r Iseldiroedd, gyda'r sianel #grafschaft-mesh, y rhanbarth grafschaft-bentheim a grŵp Signal.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "8be10e2e"
+  },
+  "community.de-mesh-mvp.desc": {
+    "value": "Grŵp MeshCore a Meshtastic ar gyfer Mecklenburg-Gorllewin Pomerania, wedi'i leoli yn Rostock, gyda'r sianel #mv a grŵp Telegram.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "ef379b20"
+  },
   "community.ie-mayo-mesh.desc": {
     "value": "Grŵp defnyddwyr radio rhwyll i Swydd Mayo.",
     "_ai": true,
@@ -3269,6 +3431,12 @@
     "_seeded": "2026-11-21",
     "_source": "4901d59c"
   },
+  "project.gdfu.desc": {
+    "value": "Mae'n diweddaru cadarnwedd ailadroddyddion nRF52840 dros y radio, ar gyswllt GFSK ar wahân wrth ochr MeshCore. Llwythwr cychwyn ar yr ailadroddydd, dirprwy ESP32 ac ap gwe a ffôn, felly rwyt ti'n aros ger y dirprwy yn lle dringo at yr ailadroddydd.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "e451f2ca"
+  },
   "project.meshcore-ninja.desc": {
     "value": "Catalog o ecosystem MeshCore: rhwydweithiau rhanbarthol gyda'u gosodiadau radio, dyfeisiau, adeiladau cadarnwedd a meddalwedd. Mae ganddo hefyd gasys i'w hargraffu'n 3D a rhestr o orchmynion ailadroddydd.",
     "_ai": true,
@@ -3509,6 +3677,12 @@
     "_seeded": "2026-11-02",
     "_source": "8877399e"
   },
+  "area_change_de_mv_regions": {
+    "value": "Ychwanega'r rhanbarthau mae dy ailadroddydd yn eu gwasanaethu, pob un y tu mewn i'r un uwch ei ben: Ewrop, yr Almaen, Mecklenburg-Vorpommern a dy dref.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "69624918"
+  },
   "area_change_fr_regions": {
     "value": "Ychwanega'r rhanbarthau y mae dy ailadroddydd yn eu gwasanaethu, pob un y tu mewn i'r un uwch ei ben: Europe, France a dy ranbarth di. France yw'r rhagosodiad a'r rhanbarth cartref.",
     "_ai": true,
@@ -3634,6 +3808,300 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "6ec76c28"
+  },
+  "country_title": {
+    "value": "MeshCore {in_country}",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "1c21ac63"
+  },
+  "country_meta_title": {
+    "value": "MeshCore {in_country}: gosodiadau, sianeli, grwpiau",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "dfe74cc5"
+  },
+  "country_description": {
+    "value": "Y rhagosodiad radio MeshCore ar gyfer {country}, ei rhanbarthau a'r gosodiadau a newidiodd grwpiau lleol, gyda'r gorchmynion. Yna'r sianeli, y grwpiau, y mapiau a'r cyfarfodydd.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "a85878ca"
+  },
+  "country_lead": {
+    "value": "Gosod dy nod fel dy gymdogion {in_country}, a byddi di'n eu clywed o'r dechrau. Yna ymuna â'u sianeli a dod o hyd i'r grŵp sy'n rhedeg y rhwyll yn dy ardal di.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "1f3c86f1"
+  },
+  "country_settings_title": {
+    "value": "Gosodiadau",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "74a883a0"
+  },
+  "country_settings_none": {
+    "value": "Does gennym ni ddim gosodiadau ar gyfer {country} eto. Gofynna i grŵp lleol isod pa ragosodiad maen nhw'n ei ddefnyddio, neu {link}.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "f2b4a804"
+  },
+  "country_settings_none_link": {
+    "value": "ychwanega dy ardal",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "39737a2b"
+  },
+  "country_settings_compare": {
+    "value": "Cymhara â'r gwledydd eraill ar {link}.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "ed550c3f"
+  },
+  "country_channels_title": {
+    "value": "Sianeli",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "4c8906cf"
+  },
+  "country_groups_title": {
+    "value": "Grwpiau lleol",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "dff00c14"
+  },
+  "country_groups_none": {
+    "value": "Does dim grŵp lleol {in_country} ar y rhestr eto. Wyt ti'n rhedeg un? {link}.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "ab69428a"
+  },
+  "country_maps_title": {
+    "value": "Mapiau",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "119e66d1"
+  },
+  "country_maps_europe": {
+    "value": "Mapiau o Ewrop gyfan",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "e57dcaf8"
+  },
+  "country_meetings_title": {
+    "value": "Cyfarfodydd",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "bca705b6"
+  },
+  "country_meetings_none": {
+    "value": "Does dim cyfarfod {in_country} ar y rhestr eto.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "73bf66da"
+  },
+  "country_meetings_feed": {
+    "value": "Cael y cyfarfodydd {in_country} yn dy galendr",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "a63ace7a"
+  },
+  "country_page_link": {
+    "value": "Popeth am MeshCore {in_country}",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "5d4ddafb"
+  },
+  "in_country.at": {
+    "value": "yn Awstria",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "d7ffd2bc"
+  },
+  "in_country.be": {
+    "value": "yng Ngwlad Belg",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "6c69421c"
+  },
+  "in_country.bg": {
+    "value": "ym Mwlgaria",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "caf05fd9"
+  },
+  "in_country.ch": {
+    "value": "yn y Swistir",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "be70e242"
+  },
+  "in_country.cy": {
+    "value": "yng Nghyprus",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "a51a7041"
+  },
+  "in_country.cz": {
+    "value": "yn Tsiecia",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "83a86d85"
+  },
+  "in_country.de": {
+    "value": "yn yr Almaen",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "5724b456"
+  },
+  "in_country.dk": {
+    "value": "yn Nenmarc",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "31ed8e55"
+  },
+  "in_country.ee": {
+    "value": "yn Estonia",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "c73d4df1"
+  },
+  "in_country.es": {
+    "value": "yn Sbaen",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "5ff05e2a"
+  },
+  "in_country.fi": {
+    "value": "yn y Ffindir",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "de70eb69"
+  },
+  "in_country.fr": {
+    "value": "yn Ffrainc",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "5ecffb1e"
+  },
+  "in_country.gb": {
+    "value": "yn y Deyrnas Unedig",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "eedb6aea"
+  },
+  "in_country.gr": {
+    "value": "yng Ngwlad Groeg",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "d992ca2b"
+  },
+  "in_country.hr": {
+    "value": "yng Nghroatia",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7eeffd56"
+  },
+  "in_country.hu": {
+    "value": "yn Hwngari",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "fc22b261"
+  },
+  "in_country.ie": {
+    "value": "yn Iwerddon",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "9d4f6c3e"
+  },
+  "in_country.it": {
+    "value": "yn yr Eidal",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "ab6de23e"
+  },
+  "in_country.lt": {
+    "value": "yn Lithwania",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "e19f457f"
+  },
+  "in_country.lu": {
+    "value": "yn Lwcsembwrg",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "496c45c1"
+  },
+  "in_country.lv": {
+    "value": "yn Latfia",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "c1f302a5"
+  },
+  "in_country.mt": {
+    "value": "ym Malta",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "17e788fb"
+  },
+  "in_country.nl": {
+    "value": "yn yr Iseldiroedd",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "11eac931"
+  },
+  "in_country.no": {
+    "value": "yn Norwy",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "bb64fcac"
+  },
+  "in_country.pl": {
+    "value": "yng Ngwlad Pwyl",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "16f54a2b"
+  },
+  "in_country.pt": {
+    "value": "ym Mhortiwgal",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "2b8d267d"
+  },
+  "in_country.ro": {
+    "value": "yn Rwmania",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "d914463e"
+  },
+  "in_country.rs": {
+    "value": "yn Serbia",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "0d0225cf"
+  },
+  "in_country.se": {
+    "value": "yn Sweden",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "6316cd73"
+  },
+  "in_country.si": {
+    "value": "yn Slofenia",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "3cafe498"
+  },
+  "in_country.sk": {
+    "value": "yn Slofacia",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "00f96b25"
+  },
+  "in_country.ua": {
+    "value": "yn Wcráin",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "aaa14f38"
   },
   "area_link": {
     "value": "Dolen i'r ardal hon",

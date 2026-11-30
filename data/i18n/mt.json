@@ -3,13 +3,163 @@
     "language": "mt",
     "name": "Malti",
     "managed_by": "community",
-    "updated": "2026-11-26"
+    "updated": "2026-11-30"
   },
   "site_tagline": {
     "value": "Messaġġi off-grid madwar l-Ewropa",
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "fd77fd37"
+  },
+  "meta_title.home": {
+    "value": "MeshCore fl-Ewropa: settings, gwidi, gruppi",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "3262add3"
+  },
+  "meta_title.about": {
+    "value": "X'inhu MeshCore? Messaġġi LoRa off-grid",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "f31fb882"
+  },
+  "meta_title.community": {
+    "value": "Gruppi lokali ta' MeshCore fl-Ewropa",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "a1542340"
+  },
+  "meta_title.devices": {
+    "value": "Apparat MeshCore għall-Ewropa (868 MHz)",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "32e3a573"
+  },
+  "meta_title.firmware": {
+    "value": "Firmware ta' MeshCore: flash, console, ħarġiet",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "be1b1e4b"
+  },
+  "meta_title.firmware-changelog": {
+    "value": "Ħarġiet u aġġornamenti tal-firmware ta' MeshCore",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "d973af86"
+  },
+  "meta_title.firmware-console": {
+    "value": "Serial console ta' MeshCore fil-browser tiegħek",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "0607d479"
+  },
+  "meta_title.firmware-flasher": {
+    "value": "Web flasher ta' MeshCore għal ESP32 u nRF52",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "3d1b4026"
+  },
+  "meta_title.get-started": {
+    "value": "Ibda b'MeshCore: gwida tas-setup",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "dde44c7a"
+  },
+  "meta_title.guides": {
+    "value": "Gwidi ta' MeshCore għall-Ewropa",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "a4854c2c"
+  },
+  "meta_title.guides-antenna": {
+    "value": "Gwida tal-antenna ta' MeshCore għal 868 MHz",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "779409b6"
+  },
+  "meta_title.guides-channels": {
+    "value": "Lista tal-kanali ta' MeshCore għal kull pajjiż",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "d5a2f78b"
+  },
+  "meta_title.guides-cli": {
+    "value": "Kmandi CLI ta' MeshCore għar-repeaters",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "feefe939"
+  },
+  "meta_title.guides-filter": {
+    "value": "Filtru tal-pakketti għar-repeaters ta' MeshCore",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "55cabf10"
+  },
+  "meta_title.guides-keygen": {
+    "value": "Ġeneratur taċ-ċwievet ta' MeshCore bi prefiss",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "5a82ba85"
+  },
+  "meta_title.guides-mctomqtt": {
+    "value": "Konfigurazzjoni tal-bridge minn MeshCore għal MQTT",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "6a5078d8"
+  },
+  "meta_title.guides-mqtt": {
+    "value": "Setup ta' observer ta' MeshCore b'MQTT",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "6203301b"
+  },
+  "meta_title.guides-repeater-checklist": {
+    "value": "Checklist għal repeater ta' MeshCore",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "9116c988"
+  },
+  "meta_title.guides-resilient": {
+    "value": "Waqqaf il-floods u l-ispam fuq mesh ta' MeshCore",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "f3e7ef10"
+  },
+  "meta_title.guides-settings": {
+    "value": "Settings u preset ta' MeshCore għal kull pajjiż",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "8a68984a"
+  },
+  "meta_title.map": {
+    "value": "Mapep ta' MeshCore: kopertura u nodes live",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "66821f11"
+  },
+  "meta_title.meetings": {
+    "value": "Laqgħat ta' MeshCore fl-Ewropa",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "1706057d"
+  },
+  "meta_title.network": {
+    "value": "In-netwerk u l-observers ta' MeshCore fl-Ewropa",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "c08525af"
+  },
+  "meta_title.projects": {
+    "value": "Proġetti ta' MeshCore: apps, għodod, bridges",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "c4f9b19d"
+  },
+  "meta_title.repeater-guide": {
+    "value": "Gwida tas-setup ta' repeater ta' MeshCore",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "c9b8cb68"
   },
   "site_description": {
     "value": "Il-gwida tal-komunità għal MeshCore fl-Ewropa: kif tibda, hardware, gruppi lokali, mapep tal-kopertura u repeaters. Mhux kummerċjali u open source.",
@@ -2615,6 +2765,18 @@
     "_seeded": "2026-11-24",
     "_source": "f834cd04"
   },
+  "community.de-grafschaft-mesh.desc": {
+    "value": "Grupp li qed jibni netwerk MeshCore miftuħ fid-distrett ta' Grafschaft Bentheim, fuq il-fruntiera Olandiża, bil-kanal #grafschaft-mesh, ir-reġjun grafschaft-bentheim u grupp fuq Signal.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "8be10e2e"
+  },
+  "community.de-mesh-mvp.desc": {
+    "value": "Grupp ta' MeshCore u Meshtastic għal Mecklenburg-Western Pomerania, ibbażat f'Rostock, bil-kanal #mv u grupp fuq Telegram.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "ef379b20"
+  },
   "community.ie-mayo-mesh.desc": {
     "value": "Grupp ta' utenti tar-radju mesh għal County Mayo.",
     "_ai": true,
@@ -3269,6 +3431,12 @@
     "_seeded": "2026-11-21",
     "_source": "4901d59c"
   },
+  "project.gdfu.desc": {
+    "value": "Jaġġorna l-firmware tar-repeaters nRF52840 permezz tar-radju, fuq link GFSK separata maġenb MeshCore. Hemm bootloader fuq ir-repeater, proxy ESP32 u app tal-web u tat-telefon, biex tibqa' ħdejn il-proxy minflok ma titla' sar-repeater.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "e451f2ca"
+  },
   "project.meshcore-ninja.desc": {
     "value": "Katalgu tal-ekosistema ta' MeshCore: netwerks reġjonali bis-settings tar-radju tagħhom, apparat, builds tal-firmware u software. Fih ukoll kaxxi li tista' tipprintja bil-3D u lista ta' kmandi tar-repeater.",
     "_ai": true,
@@ -3509,6 +3677,12 @@
     "_seeded": "2026-11-02",
     "_source": "8877399e"
   },
+  "area_change_de_mv_regions": {
+    "value": "Żid ir-reġjuni li jservi r-repeater tiegħek, kull wieħed ġewwa dak ta' fuqu: Europe, Germany, Mecklenburg-Vorpommern u l-belt tiegħek.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "69624918"
+  },
   "area_change_fr_regions": {
     "value": "Żid ir-reġjuni li jservi r-repeater tiegħek, kull wieħed ġewwa dak ta' fuqu: Europe, France u r-reġjun tiegħek. France issir ir-reġjun default u r-reġjun tad-dar.",
     "_ai": true,
@@ -3634,6 +3808,300 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "6ec76c28"
+  },
+  "country_title": {
+    "value": "MeshCore {in_country}",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "1c21ac63"
+  },
+  "country_meta_title": {
+    "value": "MeshCore {in_country}: settings, kanali, gruppi",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "dfe74cc5"
+  },
+  "country_description": {
+    "value": "Il-preset tar-radju ta' MeshCore għal {country}, ir-reġjuni tiegħu u s-settings li biddlu l-gruppi lokali, bil-kmandi. Imbagħad il-kanali, il-gruppi, il-mapep u l-laqgħat.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "a85878ca"
+  },
+  "country_lead": {
+    "value": "Issettja n-node tiegħek bħall-ġirien tiegħek {in_country}, u tisimgħhom mill-bidu. Imbagħad ingħaqad mal-kanali tagħhom u sib il-grupp li jmexxi l-mesh qrib tiegħek.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "1f3c86f1"
+  },
+  "country_settings_title": {
+    "value": "Settings",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "74a883a0"
+  },
+  "country_settings_none": {
+    "value": "Għad m'għandniex settings għal {country}. Staqsi lil grupp lokali hawn taħt liema preset jużaw, jew {link}.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "f2b4a804"
+  },
+  "country_settings_none_link": {
+    "value": "żid iż-żona tiegħek",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "39737a2b"
+  },
+  "country_settings_compare": {
+    "value": "Qabbel mal-pajjiżi l-oħra fuq {link}.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "ed550c3f"
+  },
+  "country_channels_title": {
+    "value": "Kanali",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "4c8906cf"
+  },
+  "country_groups_title": {
+    "value": "Gruppi lokali",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "dff00c14"
+  },
+  "country_groups_none": {
+    "value": "L-ebda grupp lokali {in_country} għadu mhu elenkat. Tmexxi wieħed int? {link}.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "ab69428a"
+  },
+  "country_maps_title": {
+    "value": "Mapep",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "119e66d1"
+  },
+  "country_maps_europe": {
+    "value": "Mapep tal-Ewropa kollha",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "e57dcaf8"
+  },
+  "country_meetings_title": {
+    "value": "Laqgħat",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "bca705b6"
+  },
+  "country_meetings_none": {
+    "value": "L-ebda laqgħa {in_country} għadha mhix elenkata.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "73bf66da"
+  },
+  "country_meetings_feed": {
+    "value": "Daħħal il-laqgħat {in_country} fil-kalendarju tiegħek",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "a63ace7a"
+  },
+  "country_page_link": {
+    "value": "Kollox dwar MeshCore {in_country}",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "5d4ddafb"
+  },
+  "in_country.at": {
+    "value": "fl-Awstrija",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "d7ffd2bc"
+  },
+  "in_country.be": {
+    "value": "fil-Belġju",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "6c69421c"
+  },
+  "in_country.bg": {
+    "value": "fil-Bulgarija",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "caf05fd9"
+  },
+  "in_country.ch": {
+    "value": "fl-Iżvizzera",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "be70e242"
+  },
+  "in_country.cy": {
+    "value": "f'Ċipru",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "a51a7041"
+  },
+  "in_country.cz": {
+    "value": "fir-Repubblika Ċeka",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "83a86d85"
+  },
+  "in_country.de": {
+    "value": "fil-Ġermanja",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "5724b456"
+  },
+  "in_country.dk": {
+    "value": "fid-Danimarka",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "31ed8e55"
+  },
+  "in_country.ee": {
+    "value": "fl-Estonja",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "c73d4df1"
+  },
+  "in_country.es": {
+    "value": "fi Spanja",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "5ff05e2a"
+  },
+  "in_country.fi": {
+    "value": "fil-Finlandja",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "de70eb69"
+  },
+  "in_country.fr": {
+    "value": "fi Franza",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "5ecffb1e"
+  },
+  "in_country.gb": {
+    "value": "fir-Renju Unit",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "eedb6aea"
+  },
+  "in_country.gr": {
+    "value": "fil-Greċja",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "d992ca2b"
+  },
+  "in_country.hr": {
+    "value": "fil-Kroazja",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7eeffd56"
+  },
+  "in_country.hu": {
+    "value": "fl-Ungerija",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "fc22b261"
+  },
+  "in_country.ie": {
+    "value": "fl-Irlanda",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "9d4f6c3e"
+  },
+  "in_country.it": {
+    "value": "fl-Italja",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "ab6de23e"
+  },
+  "in_country.lt": {
+    "value": "fil-Litwanja",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "e19f457f"
+  },
+  "in_country.lu": {
+    "value": "fil-Lussemburgu",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "496c45c1"
+  },
+  "in_country.lv": {
+    "value": "fil-Latvja",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "c1f302a5"
+  },
+  "in_country.mt": {
+    "value": "f'Malta",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "17e788fb"
+  },
+  "in_country.nl": {
+    "value": "fl-Olanda",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "11eac931"
+  },
+  "in_country.no": {
+    "value": "fin-Norveġja",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "bb64fcac"
+  },
+  "in_country.pl": {
+    "value": "fil-Polonja",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "16f54a2b"
+  },
+  "in_country.pt": {
+    "value": "fil-Portugall",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "2b8d267d"
+  },
+  "in_country.ro": {
+    "value": "fir-Rumanija",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "d914463e"
+  },
+  "in_country.rs": {
+    "value": "fis-Serbja",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "0d0225cf"
+  },
+  "in_country.se": {
+    "value": "fl-Iżvezja",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "6316cd73"
+  },
+  "in_country.si": {
+    "value": "fis-Slovenja",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "3cafe498"
+  },
+  "in_country.sk": {
+    "value": "fis-Slovakkja",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "00f96b25"
+  },
+  "in_country.ua": {
+    "value": "fl-Ukrajna",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "aaa14f38"
   },
   "area_link": {
     "value": "Link għal din iż-żona",

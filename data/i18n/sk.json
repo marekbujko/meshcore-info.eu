@@ -3,13 +3,163 @@
     "language": "sk",
     "name": "Slovenčina",
     "managed_by": "community",
-    "updated": "2026-11-26"
+    "updated": "2026-11-30"
   },
   "site_tagline": {
     "value": "Správy mimo siete po celej Európe",
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "fd77fd37"
+  },
+  "meta_title.home": {
+    "value": "MeshCore v Európe: nastavenia, návody, skupiny",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "3262add3"
+  },
+  "meta_title.about": {
+    "value": "Čo je MeshCore? Správy cez LoRa bez siete",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "f31fb882"
+  },
+  "meta_title.community": {
+    "value": "Miestne skupiny MeshCore v Európe",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "a1542340"
+  },
+  "meta_title.devices": {
+    "value": "Zariadenia MeshCore pre Európu (868 MHz)",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "32e3a573"
+  },
+  "meta_title.firmware": {
+    "value": "Firmvér MeshCore: flashovanie, konzola, vydania",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "be1b1e4b"
+  },
+  "meta_title.firmware-changelog": {
+    "value": "Vydania a aktualizácie firmvéru MeshCore",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "d973af86"
+  },
+  "meta_title.firmware-console": {
+    "value": "Sériová konzola MeshCore v tvojom prehliadači",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "0607d479"
+  },
+  "meta_title.firmware-flasher": {
+    "value": "Webový flasher MeshCore pre ESP32 a nRF52",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "3d1b4026"
+  },
+  "meta_title.get-started": {
+    "value": "Začni s MeshCore: návod na nastavenie",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "dde44c7a"
+  },
+  "meta_title.guides": {
+    "value": "Návody k MeshCore pre Európu",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "a4854c2c"
+  },
+  "meta_title.guides-antenna": {
+    "value": "Návod k anténam MeshCore pre 868 MHz",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "779409b6"
+  },
+  "meta_title.guides-channels": {
+    "value": "Zoznam kanálov MeshCore podľa krajiny",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "d5a2f78b"
+  },
+  "meta_title.guides-cli": {
+    "value": "Príkazy CLI MeshCore pre repeatery",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "feefe939"
+  },
+  "meta_title.guides-filter": {
+    "value": "Filter paketov pre repeatery MeshCore",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "55cabf10"
+  },
+  "meta_title.guides-keygen": {
+    "value": "Generátor kľúčov MeshCore s prefixom",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "5a82ba85"
+  },
+  "meta_title.guides-mctomqtt": {
+    "value": "Konfigurácia mostu z MeshCore do MQTT",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "6a5078d8"
+  },
+  "meta_title.guides-mqtt": {
+    "value": "Nastavenie observera MeshCore cez MQTT",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "6203301b"
+  },
+  "meta_title.guides-repeater-checklist": {
+    "value": "Kontrolný zoznam pre repeater MeshCore",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "9116c988"
+  },
+  "meta_title.guides-resilient": {
+    "value": "Zastav flood a spam v mesh sieti MeshCore",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "f3e7ef10"
+  },
+  "meta_title.guides-settings": {
+    "value": "Nastavenia a predvoľba MeshCore podľa krajiny",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "8a68984a"
+  },
+  "meta_title.map": {
+    "value": "Mapy MeshCore: pokrytie a živé uzly",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "66821f11"
+  },
+  "meta_title.meetings": {
+    "value": "Stretnutia MeshCore v Európe",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "1706057d"
+  },
+  "meta_title.network": {
+    "value": "Sieť MeshCore a observery v Európe",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "c08525af"
+  },
+  "meta_title.projects": {
+    "value": "Projekty MeshCore: aplikácie, nástroje, mosty",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "c4f9b19d"
+  },
+  "meta_title.repeater-guide": {
+    "value": "Návod na nastavenie repeatera MeshCore",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "c9b8cb68"
   },
   "site_description": {
     "value": "Komunitný sprievodca po MeshCore v Európe: začiatky, hardvér, miestne skupiny, mapy pokrytia a repeatery. Nekomerčný a open source.",
@@ -2615,6 +2765,18 @@
     "_seeded": "2026-11-24",
     "_source": "f834cd04"
   },
+  "community.de-grafschaft-mesh.desc": {
+    "value": "Skupina buduje otvorenú sieť MeshCore v okrese Grafschaft Bentheim pri holandskej hranici. Má kanál #grafschaft-mesh, región grafschaft-bentheim a skupinu na Signale.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "8be10e2e"
+  },
+  "community.de-mesh-mvp.desc": {
+    "value": "Skupina pre MeshCore a Meshtastic v Meklenbursku-Prednom Pomoransku so sídlom v Rostocku. Má kanál #mv a skupinu na Telegram.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "ef379b20"
+  },
   "community.ie-mayo-mesh.desc": {
     "value": "Skupina používateľov mesh rádií v grófstve Mayo.",
     "_ai": true,
@@ -3269,6 +3431,12 @@
     "_seeded": "2026-11-21",
     "_source": "4901d59c"
   },
+  "project.gdfu.desc": {
+    "value": "Aktualizuje firmvér repeaterov s nRF52840 cez rádio, na samostatnom GFSK spojení popri MeshCore. Tvorí ho bootloader na repeateri, ESP32 proxy a webová a mobilná aplikácia, takže zostaneš pri proxy a nemusíš liezť k repeateru.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "e451f2ca"
+  },
   "project.meshcore-ninja.desc": {
     "value": "Katalóg ekosystému MeshCore: regionálne siete s ich rádiovými nastaveniami, zariadenia, zostavy firmvéru a softvér. Nájdeš v ňom aj kryty na 3D tlač a zoznam príkazov pre repeater.",
     "_ai": true,
@@ -3509,6 +3677,12 @@
     "_seeded": "2026-11-02",
     "_source": "8877399e"
   },
+  "area_change_de_mv_regions": {
+    "value": "Pridaj regióny, ktoré tvoj repeater obsluhuje, každý vnútri toho nad ním: Europe, Germany, Mecklenburg-Vorpommern a tvoje mesto.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "69624918"
+  },
   "area_change_fr_regions": {
     "value": "Pridaj regióny, ktoré tvoj repeater obsluhuje, každý vnútri toho nad ním: Európa, Francúzsko a tvoj región. Francúzsko sa stane predvoleným a domovským regiónom.",
     "_ai": true,
@@ -3634,6 +3808,300 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "6ec76c28"
+  },
+  "country_title": {
+    "value": "MeshCore {in_country}",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "1c21ac63"
+  },
+  "country_meta_title": {
+    "value": "MeshCore {in_country}: nastavenia, kanály, skupiny",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "dfe74cc5"
+  },
+  "country_description": {
+    "value": "Rádiová predvoľba MeshCore pre {country}, jej regióny a nastavenia, ktoré miestne skupiny zmenili, aj s príkazmi. Potom kanály, skupiny, mapy a stretnutia.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "a85878ca"
+  },
+  "country_lead": {
+    "value": "Nastav svoj uzol ako tvoji susedia {in_country} a budeš ich počuť hneď od začiatku. Potom sa pridaj do ich kanálov a nájdi skupinu, ktorá prevádzkuje mesh pri tebe.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "1f3c86f1"
+  },
+  "country_settings_title": {
+    "value": "Nastavenia",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "74a883a0"
+  },
+  "country_settings_none": {
+    "value": "Pre {country} zatiaľ nemáme žiadne nastavenia. Opýtaj sa miestnej skupiny nižšie, akú predvoľbu používa, alebo {link}.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "f2b4a804"
+  },
+  "country_settings_none_link": {
+    "value": "pridaj svoju oblasť",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "39737a2b"
+  },
+  "country_settings_compare": {
+    "value": "Porovnaj s ostatnými krajinami na {link}.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "ed550c3f"
+  },
+  "country_channels_title": {
+    "value": "Kanály",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "4c8906cf"
+  },
+  "country_groups_title": {
+    "value": "Miestne skupiny",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "dff00c14"
+  },
+  "country_groups_none": {
+    "value": "Zatiaľ tu nie je uvedená žiadna miestna skupina {in_country}. Vedieš nejakú? {link}.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "ab69428a"
+  },
+  "country_maps_title": {
+    "value": "Mapy",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "119e66d1"
+  },
+  "country_maps_europe": {
+    "value": "Mapy celej Európy",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "e57dcaf8"
+  },
+  "country_meetings_title": {
+    "value": "Stretnutia",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "bca705b6"
+  },
+  "country_meetings_none": {
+    "value": "Zatiaľ tu nie je uvedené žiadne stretnutie {in_country}.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "73bf66da"
+  },
+  "country_meetings_feed": {
+    "value": "Pridaj si stretnutia {in_country} do kalendára",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "a63ace7a"
+  },
+  "country_page_link": {
+    "value": "Všetko o MeshCore {in_country}",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "5d4ddafb"
+  },
+  "in_country.at": {
+    "value": "v Rakúsku",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "d7ffd2bc"
+  },
+  "in_country.be": {
+    "value": "v Belgicku",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "6c69421c"
+  },
+  "in_country.bg": {
+    "value": "v Bulharsku",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "caf05fd9"
+  },
+  "in_country.ch": {
+    "value": "vo Švajčiarsku",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "be70e242"
+  },
+  "in_country.cy": {
+    "value": "na Cypre",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "a51a7041"
+  },
+  "in_country.cz": {
+    "value": "v Česku",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "83a86d85"
+  },
+  "in_country.de": {
+    "value": "v Nemecku",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "5724b456"
+  },
+  "in_country.dk": {
+    "value": "v Dánsku",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "31ed8e55"
+  },
+  "in_country.ee": {
+    "value": "v Estónsku",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "c73d4df1"
+  },
+  "in_country.es": {
+    "value": "v Španielsku",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "5ff05e2a"
+  },
+  "in_country.fi": {
+    "value": "vo Fínsku",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "de70eb69"
+  },
+  "in_country.fr": {
+    "value": "vo Francúzsku",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "5ecffb1e"
+  },
+  "in_country.gb": {
+    "value": "v Spojenom kráľovstve",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "eedb6aea"
+  },
+  "in_country.gr": {
+    "value": "v Grécku",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "d992ca2b"
+  },
+  "in_country.hr": {
+    "value": "v Chorvátsku",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7eeffd56"
+  },
+  "in_country.hu": {
+    "value": "v Maďarsku",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "fc22b261"
+  },
+  "in_country.ie": {
+    "value": "v Írsku",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "9d4f6c3e"
+  },
+  "in_country.it": {
+    "value": "v Taliansku",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "ab6de23e"
+  },
+  "in_country.lt": {
+    "value": "v Litve",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "e19f457f"
+  },
+  "in_country.lu": {
+    "value": "v Luxembursku",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "496c45c1"
+  },
+  "in_country.lv": {
+    "value": "v Lotyšsku",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "c1f302a5"
+  },
+  "in_country.mt": {
+    "value": "na Malte",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "17e788fb"
+  },
+  "in_country.nl": {
+    "value": "v Holandsku",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "11eac931"
+  },
+  "in_country.no": {
+    "value": "v Nórsku",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "bb64fcac"
+  },
+  "in_country.pl": {
+    "value": "v Poľsku",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "16f54a2b"
+  },
+  "in_country.pt": {
+    "value": "v Portugalsku",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "2b8d267d"
+  },
+  "in_country.ro": {
+    "value": "v Rumunsku",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "d914463e"
+  },
+  "in_country.rs": {
+    "value": "v Srbsku",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "0d0225cf"
+  },
+  "in_country.se": {
+    "value": "vo Švédsku",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "6316cd73"
+  },
+  "in_country.si": {
+    "value": "v Slovinsku",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "3cafe498"
+  },
+  "in_country.sk": {
+    "value": "na Slovensku",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "00f96b25"
+  },
+  "in_country.ua": {
+    "value": "na Ukrajine",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "aaa14f38"
   },
   "area_link": {
     "value": "Odkaz na túto oblasť",
