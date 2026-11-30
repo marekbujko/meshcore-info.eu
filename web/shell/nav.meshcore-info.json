@@ -93,6 +93,22 @@
             "de": "Aus dem Browser, über USB"
           },
           "icon": "chip"
+        },
+        {
+          "id": "support",
+          "page": "support",
+          "href": "/support/",
+          "label": {
+            "nl": "Probleem oplossen",
+            "en": "Fix a problem",
+            "de": "Problem lösen"
+          },
+          "sub": {
+            "nl": "Oorzaak en oplossing per probleem",
+            "en": "The cause and the fix, per problem",
+            "de": "Ursache und Lösung je Problem"
+          },
+          "icon": "shield"
         }
       ],
       "groups": [
@@ -120,7 +136,8 @@
           },
           "items": [
             "get-started",
-            "fw-flash"
+            "fw-flash",
+            "support"
           ]
         }
       ],

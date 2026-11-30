@@ -16,3 +16,5 @@
   path: guides/antenna
 - id: channels
   path: guides/channels
+- id: help
+  path: support

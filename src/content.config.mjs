@@ -5,7 +5,7 @@ import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 
 const pages = defineCollection({
-  loader: glob({ base: './content', pattern: ['*/*.md', '*/blog/*.md', '*/guides/*.md', '*/network/*.md', '*/firmware/*.md'] }),
+  loader: glob({ base: './content', pattern: ['*/*.md', '*/blog/*.md', '*/guides/*.md', '*/network/*.md', '*/firmware/*.md', '*/support/*.md'] }),
   schema: z.object({
     title: z.string(),
     lead: z.string().optional(),
