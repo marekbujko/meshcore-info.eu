@@ -161,6 +161,48 @@
     "_seeded": "2026-11-30",
     "_source": "c9b8cb68"
   },
+  "meta_title.support": {
+    "value": "Irranġa problemi ta' MeshCore",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "2c54394c"
+  },
+  "meta_title.support-no-nodes": {
+    "value": "MeshCore ma jara l-ebda node",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "89f78105"
+  },
+  "meta_title.support-messages": {
+    "value": "Il-messaġġi ta' MeshCore ma jaslux",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "9ad8c3af"
+  },
+  "meta_title.support-bluetooth": {
+    "value": "L-app ta' MeshCore ma tikkonnettjax bil-Bluetooth",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "19ab9f7b"
+  },
+  "meta_title.support-map": {
+    "value": "In-node ta' MeshCore ma jidhirx fuq il-mappa",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "3a4081ac"
+  },
+  "meta_title.support-flasher": {
+    "value": "Il-web flasher ta' MeshCore ma jaħdimx",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "bc2b483c"
+  },
+  "meta_title.support-repeater-hears-nothing": {
+    "value": "Ir-repeater ta' MeshCore ma jisma' xejn",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "c9f8e18b"
+  },
   "site_description": {
     "value": "Il-gwida tal-komunità għal MeshCore fl-Ewropa: kif tibda, hardware, gruppi lokali, mapep tal-kopertura u repeaters. Mhux kummerċjali u open source.",
     "_ai": true,
@@ -3911,6 +3953,126 @@
     "_seeded": "2026-11-30",
     "_source": "5d4ddafb"
   },
+  "block.repeater.title": {
+    "value": "X'inhu repeater?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "4ee5a0e4"
+  },
+  "block.repeater.text": {
+    "value": "Radju mqiegħed f'post għoli li jgħaddi l-messaġġi għal kulħadd madwaru. Għandek bżonn wieħed tiegħek biss fejn il-mesh għadu ma jasalx. Il-gwida tar-repeater turik kif tqiegħdu, tagħtih il-qawwa u tissettjah.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "9e81ea20"
+  },
+  "block.room-server.title": {
+    "value": "X'inhu room server?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "6327779b"
+  },
+  "block.room-server.text": {
+    "value": "Bord żgħir tal-messaġġi fuq il-mesh. Meta tidħol, tirċievi l-posts li tlift meta kont barra l-firxa, sal-aħħar 32. Restart jew qtugħ tad-dawl iħassarhom.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "98a57348"
+  },
+  "block.companion.title": {
+    "value": "X'inhu companion?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "8a4cbdca"
+  },
+  "block.companion.text": {
+    "value": "Ir-radju tiegħek, imqabbad mal-app ta' MeshCore bil-Bluetooth jew bl-USB. Iżomm il-kuntatti u l-kanali tiegħek, u ma jgħaddix messaġġi għal ħaddieħor.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "c128b179"
+  },
+  "block.observer.title": {
+    "value": "X'inhu observer?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "e3d2bdb8"
+  },
+  "block.observer.text": {
+    "value": "Node li jirrapporta wkoll dak li jisma' permezz tal-MQTT. Kull observer juri ftit iktar mill-mesh fuq il-mapep u fl-analyser.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7a6b44ca"
+  },
+  "block.channel.title": {
+    "value": "X'inhu kanal?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "51596fc2"
+  },
+  "block.channel.text": {
+    "value": "Kanal huwa isem u ċavetta. Għal kanal hashtag bħal #nl, iċ-ċavetta toħroġ mill-isem. Għalhekk l-istess isem jagħti l-istess kanal lil kulħadd.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7c326fe4"
+  },
+  "block.region.title": {
+    "value": "X'inhu reġjun?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "99f6b59c"
+  },
+  "block.region.text": {
+    "value": "Reġjun huwa kodiċi għal żona, imdaħħal minn l-Ewropa sal-belt tiegħek. Repeater jgħaddi messaġġi flood biss għar-reġjuni li għandu.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "91dde8b6"
+  },
+  "block.preset.title": {
+    "value": "X'inhu preset tar-radju?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "666134c1"
+  },
+  "block.preset.text": {
+    "value": "Il-frekwenza, il-bandwidth, l-ispreading factor u l-coding rate flimkien. Żewġ nodes jisimgħu lil xulxin biss fuq l-istess preset. Il-paġna tas-settings turik dak li tuża ż-żona tiegħek.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "e95ec6db"
+  },
+  "block.advert.title": {
+    "value": "X'inhu advert?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "cfa70faf"
+  },
+  "block.advert.text": {
+    "value": "Pakkett iffirmat bl-isem u ċ-ċavetta ta' node, u l-pożizzjoni tiegħu jekk is-sid għażel hekk. Node jidher fil-kuntatti tiegħek u fuq il-mapep ladarba wieħed mill-adverts tiegħu jasal għandek.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "59fd7c92"
+  },
+  "block.flood.title": {
+    "value": "X'inhu flood?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "fd4a2010"
+  },
+  "block.flood.text": {
+    "value": "Messaġġ li kull repeater jgħaddih darba. L-ewwel messaġġ dirett u kull messaġġ ta' kanal isiru flood. Il-messaġġi diretti ta' wara jsegwu r-rotta li sab l-ewwel wieħed.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "d55910a6"
+  },
+  "block.help.title": {
+    "value": "Xi ħaġa ma taħdimx?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "6e8dc927"
+  },
+  "block.help.text": {
+    "value": "L-ebda node, messaġġi mitlufa, Bluetooth, il-mappa jew il-flasher: kull problema għandha paġna bil-kawża u s-soluzzjoni.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "cdb6fc70"
+  },
   "in_country.at": {
     "value": "fl-Awstrija",
     "_ai": true,
@@ -5405,6 +5567,18 @@
     "_seeded": "2026-11-02",
     "_source": "2b7ffced"
   },
+  "guides_card_support_title": {
+    "value": "Irranġa problema",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7a0dcd5a"
+  },
+  "guides_card_support_desc": {
+    "value": "L-ebda node, messaġġi mitlufa, Bluetooth, il-mappa jew il-flasher: il-kawża u s-soluzzjoni.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "23c9d6dc"
+  },
   "ch_count_one": {
     "value": "Kanal 1 instema' f'{country}.",
     "_ai": true,
@@ -6592,6 +6766,18 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "e6dbc0b0"
+  },
+  "menu_support": {
+    "value": "Irranġa problema",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7a0dcd5a"
+  },
+  "menu_support_sub": {
+    "value": "Il-kawża u s-soluzzjoni, għal kull problema",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "a2b02b6f"
   },
   "menu_fw_console": {
     "value": "Console serjali",

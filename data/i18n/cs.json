@@ -161,6 +161,48 @@
     "_seeded": "2026-11-30",
     "_source": "c9b8cb68"
   },
+  "meta_title.support": {
+    "value": "Oprava problémů s MeshCore",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "2c54394c"
+  },
+  "meta_title.support-no-nodes": {
+    "value": "MeshCore nevidí žádné uzly",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "89f78105"
+  },
+  "meta_title.support-messages": {
+    "value": "Zprávy v MeshCore nedorazí",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "9ad8c3af"
+  },
+  "meta_title.support-bluetooth": {
+    "value": "Aplikace MeshCore se nepřipojí přes Bluetooth",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "19ab9f7b"
+  },
+  "meta_title.support-map": {
+    "value": "Uzel MeshCore se nezobrazuje na mapě",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "3a4081ac"
+  },
+  "meta_title.support-flasher": {
+    "value": "Webový flasher MeshCore nefunguje",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "bc2b483c"
+  },
+  "meta_title.support-repeater-hears-nothing": {
+    "value": "Repeater MeshCore nic neslyší",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "c9f8e18b"
+  },
   "site_description": {
     "value": "Komunitní průvodce MeshCore v Evropě: první kroky, hardware, místní skupiny, mapy pokrytí a repeatery. Nekomerční a open source.",
     "_ai": true,
@@ -3911,6 +3953,126 @@
     "_seeded": "2026-11-30",
     "_source": "5d4ddafb"
   },
+  "block.repeater.title": {
+    "value": "Co je repeater?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "4ee5a0e4"
+  },
+  "block.repeater.text": {
+    "value": "Rádio umístěné vysoko, které předává zprávy pro všechny kolem. Vlastní potřebuješ jen tam, kam mesh ještě nedosáhne. Návod k repeateru ukazuje, jak ho umístit, napájet a nastavit.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "9e81ea20"
+  },
+  "block.room-server.title": {
+    "value": "Co je room server?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "6327779b"
+  },
+  "block.room-server.text": {
+    "value": "Malá nástěnka na zprávy v mesh síti. Když se přihlásíš, dostaneš příspěvky, které jsi zmeškal mimo dosah, nejvýše posledních 32. Restart nebo výpadek proudu je smaže.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "98a57348"
+  },
+  "block.companion.title": {
+    "value": "Co je companion?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "8a4cbdca"
+  },
+  "block.companion.text": {
+    "value": "Tvoje vlastní rádio, spárované s aplikací MeshCore přes Bluetooth nebo USB. Uchovává tvoje kontakty a kanály a nepředává zprávy pro ostatní.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "c128b179"
+  },
+  "block.observer.title": {
+    "value": "Co je observer?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "e3d2bdb8"
+  },
+  "block.observer.text": {
+    "value": "Uzel, který navíc hlásí přes MQTT, co slyší. Každý observer ukáže na mapách a v analyzátoru o kousek víc z mesh sítě.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7a6b44ca"
+  },
+  "block.channel.title": {
+    "value": "Co je kanál?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "51596fc2"
+  },
+  "block.channel.text": {
+    "value": "Kanál je název a klíč. U hashtagového kanálu jako #nl vychází klíč z názvu, takže stejný název dává všem stejný kanál.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7c326fe4"
+  },
+  "block.region.title": {
+    "value": "Co je region?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "99f6b59c"
+  },
+  "block.region.text": {
+    "value": "Region je kód pro oblast, vnořený od Evropy až po tvoje město. Repeater předává flood zprávy jen pro regiony, které má nastavené.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "91dde8b6"
+  },
+  "block.preset.title": {
+    "value": "Co je rádiová předvolba?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "666134c1"
+  },
+  "block.preset.text": {
+    "value": "Frekvence, šířka pásma, spreading factor a coding rate dohromady. Dva uzly se slyší jen na stejné předvolbě. Stránka s nastavením ukazuje tu, kterou používá tvoje oblast.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "e95ec6db"
+  },
+  "block.advert.title": {
+    "value": "Co je advert?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "cfa70faf"
+  },
+  "block.advert.text": {
+    "value": "Podepsaný paket s názvem uzlu, jeho klíčem a polohou, pokud ji vlastník zvolil. Uzel se objeví v tvých kontaktech a na mapách, jakmile k tobě dorazí jeden z jeho advertů.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "59fd7c92"
+  },
+  "block.flood.title": {
+    "value": "Co je flood?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "fd4a2010"
+  },
+  "block.flood.text": {
+    "value": "Zpráva, kterou každý repeater předá jednou. První přímá zpráva a každá zpráva v kanálu jdou jako flood. Další přímé zprávy jdou cestou, kterou našla ta první.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "d55910a6"
+  },
+  "block.help.title": {
+    "value": "Něco nefunguje?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "6e8dc927"
+  },
+  "block.help.text": {
+    "value": "Žádné uzly, ztracené zprávy, Bluetooth, mapa nebo flasher: každý problém má stránku s příčinou a řešením.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "cdb6fc70"
+  },
   "in_country.at": {
     "value": "v Rakousku",
     "_ai": true,
@@ -5405,6 +5567,18 @@
     "_seeded": "2026-10-26",
     "_source": "2b7ffced"
   },
+  "guides_card_support_title": {
+    "value": "Vyřeš problém",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7a0dcd5a"
+  },
+  "guides_card_support_desc": {
+    "value": "Žádné uzly, ztracené zprávy, Bluetooth, mapa nebo flasher: příčina a řešení.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "23c9d6dc"
+  },
   "ch_count_one": {
     "value": "1 kanál slyšený v zemi {country}.",
     "_ai": true,
@@ -6592,6 +6766,18 @@
     "_ai": true,
     "_seeded": "2026-10-27",
     "_source": "e6dbc0b0"
+  },
+  "menu_support": {
+    "value": "Vyřeš problém",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7a0dcd5a"
+  },
+  "menu_support_sub": {
+    "value": "Příčina a řešení pro každý problém",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "a2b02b6f"
   },
   "menu_fw_console": {
     "value": "Sériová konzole",

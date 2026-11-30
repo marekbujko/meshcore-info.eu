@@ -161,6 +161,48 @@
     "_seeded": "2026-11-30",
     "_source": "c9b8cb68"
   },
+  "meta_title.support": {
+    "value": "Reši probleme sa MeshCore",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "2c54394c"
+  },
+  "meta_title.support-no-nodes": {
+    "value": "MeshCore ne vidi nijedan čvor",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "89f78105"
+  },
+  "meta_title.support-messages": {
+    "value": "MeshCore poruke ne stižu",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "9ad8c3af"
+  },
+  "meta_title.support-bluetooth": {
+    "value": "MeshCore aplikacija se ne povezuje preko Bluetooth",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "19ab9f7b"
+  },
+  "meta_title.support-map": {
+    "value": "MeshCore čvor se ne prikazuje na mapi",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "3a4081ac"
+  },
+  "meta_title.support-flasher": {
+    "value": "MeshCore web flasher ne radi",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "bc2b483c"
+  },
+  "meta_title.support-repeater-hears-nothing": {
+    "value": "MeshCore repetitor ništa ne čuje",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "c9f8e18b"
+  },
   "site_description": {
     "value": "Vodič zajednice za MeshCore u Evropi: prvi koraci, uređaji, lokalne grupe, mape pokrivenosti i repetitori. Nekomercijalno i otvorenog koda.",
     "_ai": true,
@@ -3911,6 +3953,126 @@
     "_seeded": "2026-11-30",
     "_source": "5d4ddafb"
   },
+  "block.repeater.title": {
+    "value": "Šta je repetitor?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "4ee5a0e4"
+  },
+  "block.repeater.text": {
+    "value": "Radio postavljen visoko koji prosleđuje poruke za sve oko sebe. Sopstveni ti treba samo tamo gde mesh još ne stiže. Vodič za repetitore pokazuje kako da ga postaviš, napajaš i podesiš.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "9e81ea20"
+  },
+  "block.room-server.title": {
+    "value": "Šta je room server?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "6327779b"
+  },
+  "block.room-server.text": {
+    "value": "Mala oglasna tabla na mesh mreži. Kad se prijaviš, dobiješ objave koje si propustio dok si bio van dometa, najviše poslednje 32. Restart ili nestanak struje ih briše.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "98a57348"
+  },
+  "block.companion.title": {
+    "value": "Šta je companion?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "8a4cbdca"
+  },
+  "block.companion.text": {
+    "value": "Tvoj sopstveni radio, uparen sa MeshCore aplikacijom preko Bluetooth ili USB veze. Čuva tvoje kontakte i kanale i ne prosleđuje poruke drugih.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "c128b179"
+  },
+  "block.observer.title": {
+    "value": "Šta je observer?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "e3d2bdb8"
+  },
+  "block.observer.text": {
+    "value": "Čvor koji preko MQTT takođe javlja šta čuje. Svaki observer pokazuje malo više mesh mreže na mapama i u analizatoru.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7a6b44ca"
+  },
+  "block.channel.title": {
+    "value": "Šta je kanal?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "51596fc2"
+  },
+  "block.channel.text": {
+    "value": "Kanal je ime i ključ. Kod hashtag kanala kao što je #nl, ključ proizlazi iz imena. Zato isto ime svima daje isti kanal.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7c326fe4"
+  },
+  "block.region.title": {
+    "value": "Šta je region?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "99f6b59c"
+  },
+  "block.region.text": {
+    "value": "Region je kod za neko područje, ugnežđen od Evrope do tvog grada. Repetitor prosleđuje flood poruke samo za regione koje ima.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "91dde8b6"
+  },
+  "block.preset.title": {
+    "value": "Šta je radio preset?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "666134c1"
+  },
+  "block.preset.text": {
+    "value": "Frekvencija, širina opsega, spreading factor i coding rate zajedno. Dva čvora se čuju samo na istom presetu. Stranica s podešavanjima pokazuje onaj koji se koristi u tvom području.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "e95ec6db"
+  },
+  "block.advert.title": {
+    "value": "Šta je advert?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "cfa70faf"
+  },
+  "block.advert.text": {
+    "value": "Potpisan paket sa imenom čvora, ključem i, ako je vlasnik tako izabrao, njegovom pozicijom. Čvor se pojavljuje u tvojim kontaktima i na mapama kad te dosegne neki njegov advert.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "59fd7c92"
+  },
+  "block.flood.title": {
+    "value": "Šta je flood?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "fd4a2010"
+  },
+  "block.flood.text": {
+    "value": "Poruka koju svaki repetitor prosledi jednom. Prva direktna poruka i svaka poruka na kanalu idu kao flood. Kasnije direktne poruke prate putanju koju je pronašla prva.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "d55910a6"
+  },
+  "block.help.title": {
+    "value": "Nešto ne radi?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "6e8dc927"
+  },
+  "block.help.text": {
+    "value": "Nema čvorova, izgubljene poruke, Bluetooth, mapa ili flasher: svaki problem ima stranicu sa uzrokom i rešenjem.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "cdb6fc70"
+  },
   "in_country.at": {
     "value": "u Austriji",
     "_ai": true,
@@ -5405,6 +5567,18 @@
     "_seeded": "2026-11-02",
     "_source": "2b7ffced"
   },
+  "guides_card_support_title": {
+    "value": "Reši problem",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7a0dcd5a"
+  },
+  "guides_card_support_desc": {
+    "value": "Nema čvorova, izgubljene poruke, Bluetooth, mapa ili flasher: uzrok i rešenje.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "23c9d6dc"
+  },
   "ch_count_one": {
     "value": "Kanali koji se čuju u zemlji {country}: 1.",
     "_ai": true,
@@ -6592,6 +6766,18 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "e6dbc0b0"
+  },
+  "menu_support": {
+    "value": "Reši problem",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7a0dcd5a"
+  },
+  "menu_support_sub": {
+    "value": "Uzrok i rešenje, za svaki problem",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "a2b02b6f"
   },
   "menu_fw_console": {
     "value": "Serijska konzola",

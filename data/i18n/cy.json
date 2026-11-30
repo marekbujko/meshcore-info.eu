@@ -161,6 +161,48 @@
     "_seeded": "2026-11-30",
     "_source": "c9b8cb68"
   },
+  "meta_title.support": {
+    "value": "Datrys problemau MeshCore",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "2c54394c"
+  },
+  "meta_title.support-no-nodes": {
+    "value": "MeshCore ddim yn gweld unrhyw nodau",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "89f78105"
+  },
+  "meta_title.support-messages": {
+    "value": "Negeseuon MeshCore ddim yn cyrraedd",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "9ad8c3af"
+  },
+  "meta_title.support-bluetooth": {
+    "value": "Ap MeshCore ddim yn cysylltu dros Bluetooth",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "19ab9f7b"
+  },
+  "meta_title.support-map": {
+    "value": "Nod MeshCore ddim yn ymddangos ar y map",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "3a4081ac"
+  },
+  "meta_title.support-flasher": {
+    "value": "Fflachiwr gwe MeshCore ddim yn gweithio",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "bc2b483c"
+  },
+  "meta_title.support-repeater-hears-nothing": {
+    "value": "Ailadroddydd MeshCore ddim yn clywed dim byd",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "c9f8e18b"
+  },
   "site_description": {
     "value": "Y canllaw cymunedol i MeshCore yn Ewrop: dechrau arni, caledwedd, grwpiau lleol, mapiau darpariaeth ac ailadroddyddion. Anfasnachol a chod agored.",
     "_ai": true,
@@ -3911,6 +3953,126 @@
     "_seeded": "2026-11-30",
     "_source": "5d4ddafb"
   },
+  "block.repeater.title": {
+    "value": "Beth yw ailadroddydd?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "4ee5a0e4"
+  },
+  "block.repeater.text": {
+    "value": "Radio wedi'i osod yn uchel sy'n trosglwyddo negeseuon i bawb o'i gwmpas. Dim ond lle nad yw'r rhwyll yn cyrraedd eto mae angen un dy hun arnat ti. Mae'r canllaw ailadroddydd yn dangos sut i'w osod, ei bweru a'i ffurfweddu.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "9e81ea20"
+  },
+  "block.room-server.title": {
+    "value": "Beth yw gweinydd ystafell?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "6327779b"
+  },
+  "block.room-server.text": {
+    "value": "Hysbysfwrdd bach ar y rhwyll. Pan fyddi di'n mewngofnodi, rwyt ti'n cael y negeseuon a gollaist ti tra oeddet ti allan o gyrraedd, hyd at y 32 olaf. Mae ailgychwyn neu doriad pŵer yn eu clirio.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "98a57348"
+  },
+  "block.companion.title": {
+    "value": "Beth yw cydymaith?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "8a4cbdca"
+  },
+  "block.companion.text": {
+    "value": "Dy radio dy hun, wedi'i baru ag ap MeshCore dros Bluetooth neu USB. Mae'n cadw dy gysylltiadau a dy sianeli, a dydy e ddim yn trosglwyddo negeseuon i eraill.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "c128b179"
+  },
+  "block.observer.title": {
+    "value": "Beth yw arsylwr?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "e3d2bdb8"
+  },
+  "block.observer.text": {
+    "value": "Nod sydd hefyd yn adrodd yr hyn mae'n ei glywed dros MQTT. Mae pob arsylwr yn dangos ychydig mwy o'r rhwyll ar y mapiau ac yn y dadansoddwr.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7a6b44ca"
+  },
+  "block.channel.title": {
+    "value": "Beth yw sianel?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "51596fc2"
+  },
+  "block.channel.text": {
+    "value": "Enw ac allwedd yw sianel. Ar gyfer sianel hashnod fel #nl, mae'r allwedd yn deillio o'r enw. Felly mae'r un enw yn rhoi'r un sianel i bawb.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7c326fe4"
+  },
+  "block.region.title": {
+    "value": "Beth yw rhanbarth?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "99f6b59c"
+  },
+  "block.region.text": {
+    "value": "Cod ar gyfer ardal yw rhanbarth, wedi'i nythu o Ewrop i lawr i dy dref di. Dim ond ar gyfer y rhanbarthau sydd ganddo mae ailadroddydd yn trosglwyddo negeseuon gorlif.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "91dde8b6"
+  },
+  "block.preset.title": {
+    "value": "Beth yw rhagosodiad radio?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "666134c1"
+  },
+  "block.preset.text": {
+    "value": "Amledd, lled band, ffactor lledaenu a chyfradd codio gyda'i gilydd. Dim ond ar yr un rhagosodiad mae dau nod yn clywed ei gilydd. Mae'r dudalen gosodiadau yn dangos yr un mae dy ardal yn ei ddefnyddio.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "e95ec6db"
+  },
+  "block.advert.title": {
+    "value": "Beth yw advert?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "cfa70faf"
+  },
+  "block.advert.text": {
+    "value": "Pecyn wedi'i lofnodi gydag enw ac allwedd nod, a'i leoliad os dewisodd ei berchennog hynny. Mae nod yn ymddangos yn dy gysylltiadau ac ar y mapiau unwaith i un o'i adverts dy gyrraedd di.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "59fd7c92"
+  },
+  "block.flood.title": {
+    "value": "Beth yw gorlif?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "fd4a2010"
+  },
+  "block.flood.text": {
+    "value": "Neges mae pob ailadroddydd yn ei throsglwyddo unwaith. Mae neges uniongyrchol gyntaf a phob neges sianel yn mynd fel gorlif. Mae negeseuon uniongyrchol diweddarach yn dilyn y llwybr a ganfu'r gyntaf.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "d55910a6"
+  },
+  "block.help.title": {
+    "value": "Rhywbeth ddim yn gweithio?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "6e8dc927"
+  },
+  "block.help.text": {
+    "value": "Dim nodau, negeseuon coll, Bluetooth, y map neu'r fflachiwr: mae gan bob problem dudalen gyda'r achos a'r ateb.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "cdb6fc70"
+  },
   "in_country.at": {
     "value": "yn Awstria",
     "_ai": true,
@@ -5405,6 +5567,18 @@
     "_seeded": "2026-11-02",
     "_source": "2b7ffced"
   },
+  "guides_card_support_title": {
+    "value": "Datrys problem",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7a0dcd5a"
+  },
+  "guides_card_support_desc": {
+    "value": "Dim nodau, negeseuon coll, Bluetooth, y map neu'r fflachiwr: yr achos a'r ateb.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "23c9d6dc"
+  },
   "ch_count_one": {
     "value": "1 sianel a glywyd yn {country}.",
     "_ai": true,
@@ -6592,6 +6766,18 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "e6dbc0b0"
+  },
+  "menu_support": {
+    "value": "Datrys problem",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7a0dcd5a"
+  },
+  "menu_support_sub": {
+    "value": "Yr achos a'r ateb, fesul problem",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "a2b02b6f"
   },
   "menu_fw_console": {
     "value": "Consol cyfresol",

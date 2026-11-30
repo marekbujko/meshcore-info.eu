@@ -161,6 +161,48 @@
     "_seeded": "2026-11-30",
     "_source": "c9b8cb68"
   },
+  "meta_title.support": {
+    "value": "MeshCore-problémák megoldása",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "2c54394c"
+  },
+  "meta_title.support-no-nodes": {
+    "value": "A MeshCore nem lát egy csomópontot sem",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "89f78105"
+  },
+  "meta_title.support-messages": {
+    "value": "Nem érkeznek meg a MeshCore-üzenetek",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "9ad8c3af"
+  },
+  "meta_title.support-bluetooth": {
+    "value": "A MeshCore app nem csatlakozik Bluetooth-on",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "19ab9f7b"
+  },
+  "meta_title.support-map": {
+    "value": "A MeshCore-csomópont nem jelenik meg a térképen",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "3a4081ac"
+  },
+  "meta_title.support-flasher": {
+    "value": "Nem működik a MeshCore webes flasher",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "bc2b483c"
+  },
+  "meta_title.support-repeater-hears-nothing": {
+    "value": "A MeshCore-átjátszó nem hall semmit",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "c9f8e18b"
+  },
   "site_description": {
     "value": "A közösségi útmutató a MeshCore-hoz Európában: első lépések, hardver, helyi csoportok, lefedettségi térképek és átjátszók. Nem kereskedelmi és nyílt forráskódú.",
     "_ai": true,
@@ -3911,6 +3953,126 @@
     "_seeded": "2026-11-30",
     "_source": "5d4ddafb"
   },
+  "block.repeater.title": {
+    "value": "Mi az az átjátszó?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "4ee5a0e4"
+  },
+  "block.repeater.text": {
+    "value": "Magasra helyezett rádió, amely mindenkinek továbbítja az üzeneteket a környékén. Sajátra csak ott van szükséged, ahová a mesh még nem ér el. Az átjátszó-útmutató megmutatja, hogyan helyezd el, lásd el árammal és állítsd be.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "9e81ea20"
+  },
+  "block.room-server.title": {
+    "value": "Mi az a room server?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "6327779b"
+  },
+  "block.room-server.text": {
+    "value": "Egy kis üzenőfal a mesh-en. Bejelentkezéskor megkapod a hatótávon kívül töltött idő alatt kihagyott bejegyzéseket, legfeljebb az utolsó 32-t. Újraindítás vagy áramszünet törli őket.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "98a57348"
+  },
+  "block.companion.title": {
+    "value": "Mi az a companion?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "8a4cbdca"
+  },
+  "block.companion.text": {
+    "value": "A saját rádiód, amelyet Bluetooth-on vagy USB-n párosítasz a MeshCore apphoz. Tárolja a kapcsolataidat és csatornáidat, de mások üzeneteit nem továbbítja.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "c128b179"
+  },
+  "block.observer.title": {
+    "value": "Mi az a megfigyelő?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "e3d2bdb8"
+  },
+  "block.observer.text": {
+    "value": "Olyan csomópont, amely MQTT-n azt is jelenti, amit hall. Minden megfigyelő egy kicsit többet mutat meg a mesh-ből a térképeken és az elemzőben.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7a6b44ca"
+  },
+  "block.channel.title": {
+    "value": "Mi az a csatorna?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "51596fc2"
+  },
+  "block.channel.text": {
+    "value": "A csatorna egy név és egy kulcs. Egy hashtag-csatornánál, például a #nl esetén, a kulcs a névből adódik. Így ugyanaz a név mindenkinek ugyanazt a csatornát adja.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7c326fe4"
+  },
+  "block.region.title": {
+    "value": "Mi az a régió?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "99f6b59c"
+  },
+  "block.region.text": {
+    "value": "A régió egy terület kódja, egymásba ágyazva Európától a településedig. Az átjátszó csak azoknak a régióknak továbbít flood üzeneteket, amelyeket tárol.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "91dde8b6"
+  },
+  "block.preset.title": {
+    "value": "Mi az a rádiós előbeállítás?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "666134c1"
+  },
+  "block.preset.text": {
+    "value": "A frekvencia, a sávszélesség, a spreading factor és a coding rate együtt. Két csomópont csak azonos előbeállításon hallja egymást. A beállítások oldal megmutatja, melyiket használják a környékeden.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "e95ec6db"
+  },
+  "block.advert.title": {
+    "value": "Mi az az advert?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "cfa70faf"
+  },
+  "block.advert.text": {
+    "value": "Aláírt csomag egy csomópont nevével, kulcsával és, ha a tulajdonosa így döntött, a helyzetével. Egy csomópont akkor jelenik meg a kapcsolataid között és a térképeken, ha egy advertje eljutott hozzád.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "59fd7c92"
+  },
+  "block.flood.title": {
+    "value": "Mi az a flood?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "fd4a2010"
+  },
+  "block.flood.text": {
+    "value": "Olyan üzenet, amelyet minden átjátszó egyszer továbbít. Az első közvetlen üzenet és minden csatornaüzenet flood. A későbbi közvetlen üzenetek az első által talált útvonalat követik.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "d55910a6"
+  },
+  "block.help.title": {
+    "value": "Valami nem működik?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "6e8dc927"
+  },
+  "block.help.text": {
+    "value": "Nincsenek csomópontok, elvesznek az üzenetek, Bluetooth, a térkép vagy a flasher: minden problémához van egy oldal az okkal és a megoldással.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "cdb6fc70"
+  },
   "in_country.at": {
     "value": "Ausztriában",
     "_ai": true,
@@ -5405,6 +5567,18 @@
     "_seeded": "2026-10-26",
     "_source": "2b7ffced"
   },
+  "guides_card_support_title": {
+    "value": "Probléma megoldása",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7a0dcd5a"
+  },
+  "guides_card_support_desc": {
+    "value": "Nincsenek csomópontok, elvesznek az üzenetek, Bluetooth, a térkép vagy a flasher: az ok és a megoldás.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "23c9d6dc"
+  },
   "ch_count_one": {
     "value": "1 csatornát hallottak itt: {country}.",
     "_ai": true,
@@ -6592,6 +6766,18 @@
     "_ai": true,
     "_seeded": "2026-10-27",
     "_source": "e6dbc0b0"
+  },
+  "menu_support": {
+    "value": "Probléma megoldása",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7a0dcd5a"
+  },
+  "menu_support_sub": {
+    "value": "Az ok és a megoldás, problémánként",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "a2b02b6f"
   },
   "menu_fw_console": {
     "value": "Soros konzol",

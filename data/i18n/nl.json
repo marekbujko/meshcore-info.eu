@@ -161,6 +161,48 @@
     "_seeded": "2026-11-30",
     "_source": "c9b8cb68"
   },
+  "meta_title.support": {
+    "value": "MeshCore-problemen oplossen",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "2c54394c"
+  },
+  "meta_title.support-no-nodes": {
+    "value": "MeshCore ziet geen nodes",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "89f78105"
+  },
+  "meta_title.support-messages": {
+    "value": "MeshCore-berichten komen niet aan",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "9ad8c3af"
+  },
+  "meta_title.support-bluetooth": {
+    "value": "MeshCore-app maakt geen verbinding via Bluetooth",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "19ab9f7b"
+  },
+  "meta_title.support-map": {
+    "value": "MeshCore-node staat niet op de kaart",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "3a4081ac"
+  },
+  "meta_title.support-flasher": {
+    "value": "MeshCore-webflasher werkt niet",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "bc2b483c"
+  },
+  "meta_title.support-repeater-hears-nothing": {
+    "value": "MeshCore-repeater hoort niets",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "c9f8e18b"
+  },
   "site_description": {
     "value": "De communitygids voor MeshCore in Europa: beginnen, hardware, lokale groepen, dekkingskaarten en repeaters. Niet-commercieel en open source.",
     "_ai": true,
@@ -3911,6 +3953,126 @@
     "_seeded": "2026-11-30",
     "_source": "5d4ddafb"
   },
+  "block.repeater.title": {
+    "value": "Wat is een repeater?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "4ee5a0e4"
+  },
+  "block.repeater.text": {
+    "value": "Een hoog geplaatste radio die berichten doorgeeft voor iedereen in de buurt. Je hebt er alleen zelf een nodig waar de mesh nog niet komt. De repeatergids laat zien hoe je er een plaatst, van stroom voorziet en instelt.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "9e81ea20"
+  },
+  "block.room-server.title": {
+    "value": "Wat is een room server?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "6327779b"
+  },
+  "block.room-server.text": {
+    "value": "Een klein prikbord op de mesh. Als je inlogt, krijg je de berichten die je buiten bereik miste, tot de laatste 32. Een herstart of stroomuitval wist ze.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "98a57348"
+  },
+  "block.companion.title": {
+    "value": "Wat is een companion?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "8a4cbdca"
+  },
+  "block.companion.text": {
+    "value": "Je eigen radio, gekoppeld aan de MeshCore-app via Bluetooth of USB. Hij bewaart je contacten en kanalen, en geeft geen berichten door voor anderen.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "c128b179"
+  },
+  "block.observer.title": {
+    "value": "Wat is een observer?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "e3d2bdb8"
+  },
+  "block.observer.text": {
+    "value": "Een node die ook via MQTT doorgeeft wat hij hoort. Elke observer laat op de kaarten en in de analyser een stukje meer van de mesh zien.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7a6b44ca"
+  },
+  "block.channel.title": {
+    "value": "Wat is een kanaal?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "51596fc2"
+  },
+  "block.channel.text": {
+    "value": "Een kanaal is een naam en een sleutel. Bij een hashtagkanaal zoals #nl volgt de sleutel uit de naam. Dezelfde naam geeft dus voor iedereen hetzelfde kanaal.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7c326fe4"
+  },
+  "block.region.title": {
+    "value": "Wat is een regio?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "99f6b59c"
+  },
+  "block.region.text": {
+    "value": "Een regio is een code voor een gebied, genest van Europa tot je eigen plaats. Een repeater geeft flood-berichten alleen door voor de regio's die hij heeft.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "91dde8b6"
+  },
+  "block.preset.title": {
+    "value": "Wat is een radiopreset?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "666134c1"
+  },
+  "block.preset.text": {
+    "value": "Frequentie, bandbreedte, spreading factor en coding rate samen. Twee nodes horen elkaar alleen op dezelfde preset. De instellingenpagina toont de preset die jouw gebied gebruikt.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "e95ec6db"
+  },
+  "block.advert.title": {
+    "value": "Wat is een advert?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "cfa70faf"
+  },
+  "block.advert.text": {
+    "value": "Een ondertekend pakket met de naam en sleutel van een node, en de positie als de eigenaar dat koos. Een node verschijnt in je contacten en op de kaarten zodra een van zijn adverts je bereikt heeft.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "59fd7c92"
+  },
+  "block.flood.title": {
+    "value": "Wat is een flood?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "fd4a2010"
+  },
+  "block.flood.text": {
+    "value": "Een bericht dat elke repeater één keer doorgeeft. Een eerste direct bericht en elk kanaalbericht gaan als flood. Latere directe berichten volgen de route die het eerste vond.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "d55910a6"
+  },
+  "block.help.title": {
+    "value": "Werkt er iets niet?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "6e8dc927"
+  },
+  "block.help.text": {
+    "value": "Geen nodes, verloren berichten, Bluetooth, de kaart of de flasher: elk probleem heeft een pagina met de oorzaak en de oplossing.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "cdb6fc70"
+  },
   "in_country.at": {
     "value": "in Oostenrijk",
     "_ai": true,
@@ -5405,6 +5567,18 @@
     "_seeded": "2026-10-26",
     "_source": "2b7ffced"
   },
+  "guides_card_support_title": {
+    "value": "Een probleem oplossen",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7a0dcd5a"
+  },
+  "guides_card_support_desc": {
+    "value": "Geen nodes, verloren berichten, Bluetooth, de kaart of de flasher: de oorzaak en de oplossing.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "23c9d6dc"
+  },
   "ch_count_one": {
     "value": "1 kanaal gehoord in {country}.",
     "_ai": true,
@@ -6592,6 +6766,18 @@
     "_ai": true,
     "_seeded": "2026-10-27",
     "_source": "e6dbc0b0"
+  },
+  "menu_support": {
+    "value": "Een probleem oplossen",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7a0dcd5a"
+  },
+  "menu_support_sub": {
+    "value": "De oorzaak en de oplossing, per probleem",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "a2b02b6f"
   },
   "menu_fw_console": {
     "value": "Seriële console",

@@ -161,6 +161,48 @@
     "_seeded": "2026-11-30",
     "_source": "c9b8cb68"
   },
+  "meta_title.support": {
+    "value": "Novērs MeshCore problēmas",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "2c54394c"
+  },
+  "meta_title.support-no-nodes": {
+    "value": "MeshCore neredz nevienu mezglu",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "89f78105"
+  },
+  "meta_title.support-messages": {
+    "value": "MeshCore ziņas nepienāk",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "9ad8c3af"
+  },
+  "meta_title.support-bluetooth": {
+    "value": "MeshCore lietotne nesavienojas caur Bluetooth",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "19ab9f7b"
+  },
+  "meta_title.support-map": {
+    "value": "MeshCore mezgls neparādās kartē",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "3a4081ac"
+  },
+  "meta_title.support-flasher": {
+    "value": "MeshCore tīmekļa flasher nedarbojas",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "bc2b483c"
+  },
+  "meta_title.support-repeater-hears-nothing": {
+    "value": "MeshCore retranslators neko nedzird",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "c9f8e18b"
+  },
   "site_description": {
     "value": "Kopienas ceļvedis par MeshCore Eiropā: pirmie soļi, aparatūra, vietējās grupas, pārklājuma kartes un retranslatori. Nekomerciāls un atvērtā koda.",
     "_ai": true,
@@ -3911,6 +3953,126 @@
     "_seeded": "2026-11-30",
     "_source": "5d4ddafb"
   },
+  "block.repeater.title": {
+    "value": "Kas ir retranslators?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "4ee5a0e4"
+  },
+  "block.repeater.text": {
+    "value": "Augstu novietots radio, kas pārsūta ziņas visiem apkārtējiem. Savs tev vajadzīgs tikai tur, kur mesh tīkls vēl nesniedzas. Retranslatoru ceļvedī uzzināsi, kā to novietot, barot un iestatīt.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "9e81ea20"
+  },
+  "block.room-server.title": {
+    "value": "Kas ir room server?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "6327779b"
+  },
+  "block.room-server.text": {
+    "value": "Neliels ziņojumu dēlis mesh tīklā. Kad tu piesakies, saņem ierakstus, kurus palaidi garām ārpus sniedzamības, līdz pēdējiem 32. Restartēšana vai strāvas pārtraukums tos izdzēš.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "98a57348"
+  },
+  "block.companion.title": {
+    "value": "Kas ir companion?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "8a4cbdca"
+  },
+  "block.companion.text": {
+    "value": "Tavs paša radio, savienots pārī ar MeshCore lietotni caur Bluetooth vai USB. Tas glabā tavus kontaktus un kanālus un nepārsūta ziņas citiem.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "c128b179"
+  },
+  "block.observer.title": {
+    "value": "Kas ir novērotājs?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "e3d2bdb8"
+  },
+  "block.observer.text": {
+    "value": "Mezgls, kas arī ziņo caur MQTT, ko tas dzird. Katrs novērotājs kartēs un analizatorā parāda nedaudz vairāk no mesh tīkla.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7a6b44ca"
+  },
+  "block.channel.title": {
+    "value": "Kas ir kanāls?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "51596fc2"
+  },
+  "block.channel.text": {
+    "value": "Kanāls ir nosaukums un atslēga. Hashtag kanālam, piemēram, #nl, atslēgu nosaka nosaukums. Tāpēc vienāds nosaukums visiem dod vienu un to pašu kanālu.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7c326fe4"
+  },
+  "block.region.title": {
+    "value": "Kas ir reģions?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "99f6b59c"
+  },
+  "block.region.text": {
+    "value": "Reģions ir apgabala kods, ligzdots no Eiropas līdz tavai pilsētai. Retranslators pārsūta flood ziņas tikai tiem reģioniem, kas tam ir iestatīti.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "91dde8b6"
+  },
+  "block.preset.title": {
+    "value": "Kas ir radio priekšiestatījums?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "666134c1"
+  },
+  "block.preset.text": {
+    "value": "Frekvence, joslas platums, izkliedes faktors un kodēšanas ātrums kopā. Divi mezgli dzird viens otru tikai ar vienu priekšiestatījumu. Iestatījumu lapā redzēsi, kuru izmanto tavā apkārtnē.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "e95ec6db"
+  },
+  "block.advert.title": {
+    "value": "Kas ir advert?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "cfa70faf"
+  },
+  "block.advert.text": {
+    "value": "Parakstīta pakete ar mezgla nosaukumu, atslēgu un, ja īpašnieks to izvēlējies, atrašanās vietu. Mezgls parādās tavos kontaktos un kartēs, tiklīdz tu saņem kādu tā advert.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "59fd7c92"
+  },
+  "block.flood.title": {
+    "value": "Kas ir flood?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "fd4a2010"
+  },
+  "block.flood.text": {
+    "value": "Ziņa, ko katrs retranslators pārsūta vienu reizi. Pirmā tiešā ziņa un katra kanāla ziņa tiek sūtīta kā flood. Nākamās tiešās ziņas iet pa ceļu, ko atrada pirmā.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "d55910a6"
+  },
+  "block.help.title": {
+    "value": "Kaut kas nedarbojas?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "6e8dc927"
+  },
+  "block.help.text": {
+    "value": "Nav mezglu, pazudušas ziņas, Bluetooth, karte vai flasher: katrai problēmai ir lapa ar cēloni un risinājumu.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "cdb6fc70"
+  },
   "in_country.at": {
     "value": "Austrijā",
     "_ai": true,
@@ -5405,6 +5567,18 @@
     "_seeded": "2026-11-02",
     "_source": "2b7ffced"
   },
+  "guides_card_support_title": {
+    "value": "Novērs problēmu",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7a0dcd5a"
+  },
+  "guides_card_support_desc": {
+    "value": "Nav mezglu, pazudušas ziņas, Bluetooth, karte vai flasher: cēlonis un risinājums.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "23c9d6dc"
+  },
   "ch_count_one": {
     "value": "{country} dzirdēts 1 kanāls.",
     "_ai": true,
@@ -6592,6 +6766,18 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "e6dbc0b0"
+  },
+  "menu_support": {
+    "value": "Novērs problēmu",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7a0dcd5a"
+  },
+  "menu_support_sub": {
+    "value": "Cēlonis un risinājums katrai problēmai",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "a2b02b6f"
   },
   "menu_fw_console": {
     "value": "Seriālā konsole",

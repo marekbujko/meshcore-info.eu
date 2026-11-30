@@ -161,6 +161,48 @@
     "_seeded": "2026-11-30",
     "_source": "c9b8cb68"
   },
+  "meta_title.support": {
+    "value": "MeshCore problemų sprendimas",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "2c54394c"
+  },
+  "meta_title.support-no-nodes": {
+    "value": "MeshCore nemato jokių mazgų",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "89f78105"
+  },
+  "meta_title.support-messages": {
+    "value": "MeshCore žinutės neateina",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "9ad8c3af"
+  },
+  "meta_title.support-bluetooth": {
+    "value": "MeshCore programėlė nesijungia per Bluetooth",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "19ab9f7b"
+  },
+  "meta_title.support-map": {
+    "value": "MeshCore mazgas nerodomas žemėlapyje",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "3a4081ac"
+  },
+  "meta_title.support-flasher": {
+    "value": "MeshCore žiniatinklio diegimo įrankis neveikia",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "bc2b483c"
+  },
+  "meta_title.support-repeater-hears-nothing": {
+    "value": "MeshCore retransliatorius nieko negirdi",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "c9f8e18b"
+  },
   "site_description": {
     "value": "Bendruomenės vadovas apie MeshCore Europoje: pradžia, įranga, vietos grupės, aprėpties žemėlapiai ir kartotuvai. Nekomercinis ir atvirojo kodo.",
     "_ai": true,
@@ -3911,6 +3953,126 @@
     "_seeded": "2026-11-30",
     "_source": "5d4ddafb"
   },
+  "block.repeater.title": {
+    "value": "Kas yra retransliatorius?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "4ee5a0e4"
+  },
+  "block.repeater.text": {
+    "value": "Aukštai pastatytas radijas, kuris perduoda žinutes visiems aplink. Savo reikia tik ten, kur mesh tinklas dar nesiekia. Retransliatoriaus vadove rasi, kaip jį pastatyti, maitinti ir nustatyti.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "9e81ea20"
+  },
+  "block.room-server.title": {
+    "value": "Kas yra kambario serveris?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "6327779b"
+  },
+  "block.room-server.text": {
+    "value": "Nedidelė skelbimų lenta mesh tinkle. Prisijungęs gauni įrašus, kuriuos praleidai būdamas už ryšio ribų, iki 32 paskutinių. Perkrovimas ar elektros dingimas juos ištrina.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "98a57348"
+  },
+  "block.companion.title": {
+    "value": "Kas yra kompanionas?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "8a4cbdca"
+  },
+  "block.companion.text": {
+    "value": "Tavo paties radijas, susietas su MeshCore programėle per Bluetooth arba USB. Jis saugo tavo kontaktus ir kanalus, bet neperduoda žinučių kitiems.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "c128b179"
+  },
+  "block.observer.title": {
+    "value": "Kas yra stebėtojas?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "e3d2bdb8"
+  },
+  "block.observer.text": {
+    "value": "Mazgas, kuris dar ir praneša per MQTT, ką girdi. Kiekvienas stebėtojas žemėlapiuose ir analizatoriuje parodo šiek tiek daugiau mesh tinklo.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7a6b44ca"
+  },
+  "block.channel.title": {
+    "value": "Kas yra kanalas?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "51596fc2"
+  },
+  "block.channel.text": {
+    "value": "Kanalas yra pavadinimas ir raktas. Grotažymės kanalo, pvz., #nl, raktas išvedamas iš pavadinimo. Todėl tas pats pavadinimas visiems reiškia tą patį kanalą.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7c326fe4"
+  },
+  "block.region.title": {
+    "value": "Kas yra regionas?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "99f6b59c"
+  },
+  "block.region.text": {
+    "value": "Regionas yra vietovės kodas, įdėtas nuo Europos iki tavo miesto. Retransliatorius perduoda flood žinutes tik tų regionų, kuriuos turi.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "91dde8b6"
+  },
+  "block.preset.title": {
+    "value": "Kas yra radijo profilis?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "666134c1"
+  },
+  "block.preset.text": {
+    "value": "Dažnis, juostos plotis, sklaidos faktorius ir kodavimo sparta kartu. Du mazgai girdi vienas kitą tik su tuo pačiu profiliu. Nustatymų puslapyje matysi, kurį naudoja tavo vietovė.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "e95ec6db"
+  },
+  "block.advert.title": {
+    "value": "Kas yra skelbimas?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "cfa70faf"
+  },
+  "block.advert.text": {
+    "value": "Pasirašytas paketas su mazgo pavadinimu, raktu ir, jei savininkas pasirinko, vieta. Mazgas atsiranda tavo kontaktuose ir žemėlapiuose, kai tave pasiekia vienas jo skelbimų.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "59fd7c92"
+  },
+  "block.flood.title": {
+    "value": "Kas yra flood?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "fd4a2010"
+  },
+  "block.flood.text": {
+    "value": "Žinutė, kurią kiekvienas retransliatorius perduoda vieną kartą. Pirma tiesioginė žinutė ir visos kanalo žinutės siunčiamos flood būdu. Vėlesnės tiesioginės žinutės eina maršrutu, kurį rado pirmoji.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "d55910a6"
+  },
+  "block.help.title": {
+    "value": "Kažkas neveikia?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "6e8dc927"
+  },
+  "block.help.text": {
+    "value": "Nėra mazgų, dingsta žinutės, Bluetooth, žemėlapis ar diegimo įrankis: kiekviena problema turi puslapį su priežastimi ir sprendimu.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "cdb6fc70"
+  },
   "in_country.at": {
     "value": "Austrijoje",
     "_ai": true,
@@ -5405,6 +5567,18 @@
     "_seeded": "2026-11-02",
     "_source": "2b7ffced"
   },
+  "guides_card_support_title": {
+    "value": "Išspręsk problemą",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7a0dcd5a"
+  },
+  "guides_card_support_desc": {
+    "value": "Nėra mazgų, dingsta žinutės, Bluetooth, žemėlapis ar diegimo įrankis: priežastis ir sprendimas.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "23c9d6dc"
+  },
   "ch_count_one": {
     "value": "Šalyje {country} girdimas 1 kanalas.",
     "_ai": true,
@@ -6592,6 +6766,18 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "e6dbc0b0"
+  },
+  "menu_support": {
+    "value": "Išspręsk problemą",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7a0dcd5a"
+  },
+  "menu_support_sub": {
+    "value": "Priežastis ir sprendimas kiekvienai problemai",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "a2b02b6f"
   },
   "menu_fw_console": {
     "value": "Nuoseklioji konsolė",

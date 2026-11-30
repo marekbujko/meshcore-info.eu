@@ -161,6 +161,48 @@
     "_seeded": "2026-11-30",
     "_source": "c9b8cb68"
   },
+  "meta_title.support": {
+    "value": "Soluciona problemas de MeshCore",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "2c54394c"
+  },
+  "meta_title.support-no-nodes": {
+    "value": "MeshCore no ve ningún nodo",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "89f78105"
+  },
+  "meta_title.support-messages": {
+    "value": "Los mensajes de MeshCore no llegan",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "9ad8c3af"
+  },
+  "meta_title.support-bluetooth": {
+    "value": "La app de MeshCore no se conecta por Bluetooth",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "19ab9f7b"
+  },
+  "meta_title.support-map": {
+    "value": "Tu nodo de MeshCore no aparece en el mapa",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "3a4081ac"
+  },
+  "meta_title.support-flasher": {
+    "value": "El flasher web de MeshCore no funciona",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "bc2b483c"
+  },
+  "meta_title.support-repeater-hears-nothing": {
+    "value": "El repetidor de MeshCore no oye nada",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "c9f8e18b"
+  },
   "site_description": {
     "value": "La guía comunitaria de MeshCore en Europa: primeros pasos, hardware, grupos locales, mapas de cobertura y repetidores. Sin ánimo de lucro y de código abierto.",
     "_ai": true,
@@ -3911,6 +3953,126 @@
     "_seeded": "2026-11-30",
     "_source": "5d4ddafb"
   },
+  "block.repeater.title": {
+    "value": "¿Qué es un repetidor?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "4ee5a0e4"
+  },
+  "block.repeater.text": {
+    "value": "Una radio colocada en alto que retransmite los mensajes de todos los que tiene alrededor. Solo necesitas uno propio donde la malla aún no llega. La guía de repetidores explica cómo colocarlo, alimentarlo y configurarlo.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "9e81ea20"
+  },
+  "block.room-server.title": {
+    "value": "¿Qué es un room server?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "6327779b"
+  },
+  "block.room-server.text": {
+    "value": "Un pequeño tablón de mensajes en la malla. Al iniciar sesión, recibes las publicaciones que te perdiste fuera de cobertura, hasta las últimas 32. Un reinicio o un corte de corriente las borra.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "98a57348"
+  },
+  "block.companion.title": {
+    "value": "¿Qué es un companion?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "8a4cbdca"
+  },
+  "block.companion.text": {
+    "value": "Tu propia radio, emparejada con la app de MeshCore por Bluetooth o USB. Guarda tus contactos y canales, y no retransmite mensajes de otros.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "c128b179"
+  },
+  "block.observer.title": {
+    "value": "¿Qué es un observador?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "e3d2bdb8"
+  },
+  "block.observer.text": {
+    "value": "Un nodo que además informa por MQTT de lo que oye. Cada observador muestra un poco más de la malla en los mapas y en el analizador.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7a6b44ca"
+  },
+  "block.channel.title": {
+    "value": "¿Qué es un canal?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "51596fc2"
+  },
+  "block.channel.text": {
+    "value": "Un canal es un nombre y una clave. En un canal con hashtag como #nl, la clave se deriva del nombre. Así, el mismo nombre da el mismo canal para todos.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7c326fe4"
+  },
+  "block.region.title": {
+    "value": "¿Qué es una región?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "99f6b59c"
+  },
+  "block.region.text": {
+    "value": "Una región es un código para una zona, anidado desde Europa hasta tu ciudad. Un repetidor solo retransmite mensajes por inundación de las regiones que tiene configuradas.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "91dde8b6"
+  },
+  "block.preset.title": {
+    "value": "¿Qué es un preajuste de radio?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "666134c1"
+  },
+  "block.preset.text": {
+    "value": "La frecuencia, el ancho de banda, el factor de dispersión y la tasa de codificación juntos. Dos nodos solo se oyen si usan el mismo preajuste. La página de ajustes muestra el que se usa en tu zona.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "e95ec6db"
+  },
+  "block.advert.title": {
+    "value": "¿Qué es un anuncio?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "cfa70faf"
+  },
+  "block.advert.text": {
+    "value": "Un paquete firmado con el nombre y la clave de un nodo y, si su dueño lo eligió, su posición. Un nodo aparece en tus contactos y en los mapas cuando te llega uno de sus anuncios.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "59fd7c92"
+  },
+  "block.flood.title": {
+    "value": "¿Qué es una inundación?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "fd4a2010"
+  },
+  "block.flood.text": {
+    "value": "Un mensaje que cada repetidor retransmite una vez. El primer mensaje directo y todos los mensajes de canal se envían por inundación. Los siguientes mensajes directos siguen la ruta que encontró el primero.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "d55910a6"
+  },
+  "block.help.title": {
+    "value": "¿Algo no funciona?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "6e8dc927"
+  },
+  "block.help.text": {
+    "value": "Sin nodos, mensajes perdidos, Bluetooth, el mapa o el flasher: cada problema tiene una página con la causa y la solución.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "cdb6fc70"
+  },
   "in_country.at": {
     "value": "en Austria",
     "_ai": true,
@@ -5405,6 +5567,18 @@
     "_seeded": "2026-10-26",
     "_source": "2b7ffced"
   },
+  "guides_card_support_title": {
+    "value": "Soluciona un problema",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7a0dcd5a"
+  },
+  "guides_card_support_desc": {
+    "value": "Sin nodos, mensajes perdidos, Bluetooth, el mapa o el flasher: la causa y la solución.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "23c9d6dc"
+  },
   "ch_count_one": {
     "value": "1 canal escuchado en {country}.",
     "_ai": true,
@@ -6592,6 +6766,18 @@
     "_ai": true,
     "_seeded": "2026-10-27",
     "_source": "e6dbc0b0"
+  },
+  "menu_support": {
+    "value": "Soluciona un problema",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7a0dcd5a"
+  },
+  "menu_support_sub": {
+    "value": "La causa y la solución, por problema",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "a2b02b6f"
   },
   "menu_fw_console": {
     "value": "Consola serie",

@@ -161,6 +161,48 @@
     "_seeded": "2026-11-30",
     "_source": "c9b8cb68"
   },
+  "meta_title.support": {
+    "value": "Lahenda MeshCore'i probleemid",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "2c54394c"
+  },
+  "meta_title.support-no-nodes": {
+    "value": "MeshCore ei näe ühtegi sõlme",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "89f78105"
+  },
+  "meta_title.support-messages": {
+    "value": "MeshCore'i sõnumid ei jõua kohale",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "9ad8c3af"
+  },
+  "meta_title.support-bluetooth": {
+    "value": "MeshCore'i rakendus ei ühendu Bluetoothi kaudu",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "19ab9f7b"
+  },
+  "meta_title.support-map": {
+    "value": "MeshCore'i sõlm ei ilmu kaardile",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "3a4081ac"
+  },
+  "meta_title.support-flasher": {
+    "value": "MeshCore'i veebiflasher ei tööta",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "bc2b483c"
+  },
+  "meta_title.support-repeater-hears-nothing": {
+    "value": "MeshCore'i repiiter ei kuule midagi",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "c9f8e18b"
+  },
   "site_description": {
     "value": "Kogukonna juhend MeshCore'i kohta Euroopas: alustamine, riistvara, kohalikud grupid, levikaardid ja kordusjaamad. Mittetulunduslik ja avatud lähtekoodiga.",
     "_ai": true,
@@ -3911,6 +3953,126 @@
     "_seeded": "2026-11-30",
     "_source": "5d4ddafb"
   },
+  "block.repeater.title": {
+    "value": "Mis on repiiter?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "4ee5a0e4"
+  },
+  "block.repeater.text": {
+    "value": "Kõrgele paigutatud raadio, mis edastab sõnumeid kõigile enda ümber. Oma repiitrit vajad ainult seal, kuhu võrk veel ei ulatu. Repiitri juhend näitab, kuidas seda paigutada, toita ja seadistada.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "9e81ea20"
+  },
+  "block.room-server.title": {
+    "value": "Mis on room server?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "6327779b"
+  },
+  "block.room-server.text": {
+    "value": "Väike teadetetahvel võrgus. Kui sisse logid, saad postitused, mis levialast väljas olles märkamata jäid, kuni viimased 32. Taaskäivitus või voolukatkestus kustutab need.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "98a57348"
+  },
+  "block.companion.title": {
+    "value": "Mis on companion?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "8a4cbdca"
+  },
+  "block.companion.text": {
+    "value": "Sinu oma raadio, mis on MeshCore'i rakendusega seotud Bluetoothi või USB kaudu. See hoiab sinu kontakte ja kanaleid ega edasta teiste sõnumeid.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "c128b179"
+  },
+  "block.observer.title": {
+    "value": "Mis on vaatleja?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "e3d2bdb8"
+  },
+  "block.observer.text": {
+    "value": "Sõlm, mis teatab ka MQTT kaudu, mida ta kuuleb. Iga vaatleja näitab kaartidel ja analüsaatoris veidi rohkem võrgust.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7a6b44ca"
+  },
+  "block.channel.title": {
+    "value": "Mis on kanal?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "51596fc2"
+  },
+  "block.channel.text": {
+    "value": "Kanal on nimi ja võti. Räsimärgiga kanali, näiteks #nl, võti tuleneb nimest. Nii annab sama nimi kõigile sama kanali.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7c326fe4"
+  },
+  "block.region.title": {
+    "value": "Mis on piirkond?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "99f6b59c"
+  },
+  "block.region.text": {
+    "value": "Piirkond on ala kood, pesastatud Euroopast kuni sinu linnani. Repiiter edastab üleujutussõnumeid ainult nende piirkondade jaoks, mis tal on.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "91dde8b6"
+  },
+  "block.preset.title": {
+    "value": "Mis on raadio eelseadistus?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "666134c1"
+  },
+  "block.preset.text": {
+    "value": "Sagedus, ribalaius, levitustegur ja kodeerimiskiirus koos. Kaks sõlme kuulevad teineteist ainult sama eelseadistusega. Seadete leht näitab, millist sinu piirkonnas kasutatakse.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "e95ec6db"
+  },
+  "block.advert.title": {
+    "value": "Mis on kuulutus?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "cfa70faf"
+  },
+  "block.advert.text": {
+    "value": "Allkirjastatud pakett sõlme nime, võtme ja, kui omanik nii valis, asukohaga. Sõlm ilmub sinu kontaktidesse ja kaartidele, kui mõni tema kuulutustest on sinuni jõudnud.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "59fd7c92"
+  },
+  "block.flood.title": {
+    "value": "Mis on üleujutus?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "fd4a2010"
+  },
+  "block.flood.text": {
+    "value": "Sõnum, mille iga repiiter edastab ühe korra. Esimene otsesõnum ja iga kanalisõnum levivad üleujutusena. Hilisemad otsesõnumid järgivad teekonda, mille esimene leidis.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "d55910a6"
+  },
+  "block.help.title": {
+    "value": "Midagi ei tööta?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "6e8dc927"
+  },
+  "block.help.text": {
+    "value": "Sõlmi pole, sõnumid kaovad, Bluetooth, kaart või flasher: igal probleemil on leht põhjuse ja lahendusega.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "cdb6fc70"
+  },
   "in_country.at": {
     "value": "Austrias",
     "_ai": true,
@@ -5405,6 +5567,18 @@
     "_seeded": "2026-11-02",
     "_source": "2b7ffced"
   },
+  "guides_card_support_title": {
+    "value": "Lahenda probleem",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7a0dcd5a"
+  },
+  "guides_card_support_desc": {
+    "value": "Sõlmi pole, sõnumid kaovad, Bluetooth, kaart või flasher: põhjus ja lahendus.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "23c9d6dc"
+  },
   "ch_count_one": {
     "value": "1 kanal kuuldud riigis {country}.",
     "_ai": true,
@@ -6592,6 +6766,18 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "e6dbc0b0"
+  },
+  "menu_support": {
+    "value": "Lahenda probleem",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7a0dcd5a"
+  },
+  "menu_support_sub": {
+    "value": "Põhjus ja lahendus iga probleemi kohta",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "a2b02b6f"
   },
   "menu_fw_console": {
     "value": "Jadakonsool",

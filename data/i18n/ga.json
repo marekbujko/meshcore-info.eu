@@ -161,6 +161,48 @@
     "_seeded": "2026-11-30",
     "_source": "c9b8cb68"
   },
+  "meta_title.support": {
+    "value": "Réitigh fadhbanna MeshCore",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "2c54394c"
+  },
+  "meta_title.support-no-nodes": {
+    "value": "Ní fheiceann MeshCore aon nód",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "89f78105"
+  },
+  "meta_title.support-messages": {
+    "value": "Ní shroicheann teachtaireachtaí MeshCore a gceann scríbe",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "9ad8c3af"
+  },
+  "meta_title.support-bluetooth": {
+    "value": "Ní cheanglaíonn aip MeshCore thar Bluetooth",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "19ab9f7b"
+  },
+  "meta_title.support-map": {
+    "value": "Ní thaispeántar nód MeshCore ar an léarscáil",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "3a4081ac"
+  },
+  "meta_title.support-flasher": {
+    "value": "Ní oibríonn splancaire gréasáin MeshCore",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "bc2b483c"
+  },
+  "meta_title.support-repeater-hears-nothing": {
+    "value": "Ní chloiseann athsheoltóir MeshCore aon rud",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "c9f8e18b"
+  },
   "site_description": {
     "value": "Treoir an phobail do MeshCore san Eoraip: tosú, crua-earraí, grúpaí áitiúla, léarscáileanna clúdaigh agus athsheoltóirí. Neamhthráchtálach agus foinse oscailte.",
     "_ai": true,
@@ -3911,6 +3953,126 @@
     "_seeded": "2026-11-30",
     "_source": "5d4ddafb"
   },
+  "block.repeater.title": {
+    "value": "Cad is athsheoltóir ann?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "4ee5a0e4"
+  },
+  "block.repeater.text": {
+    "value": "Raidió in áit ard a sheolann teachtaireachtaí ar aghaidh do chách timpeall air. Ní theastaíonn do cheann féin uait ach san áit nach sroicheann an mogalra fós. Taispeánann an treoir athsheoltóra conas ceann a shuíomh, a chumhachtú agus a shocrú.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "9e81ea20"
+  },
+  "block.room-server.title": {
+    "value": "Cad is freastalaí seomra ann?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "6327779b"
+  },
+  "block.room-server.text": {
+    "value": "Clár fógraí beag ar an mogalra. Nuair a logálann tú isteach, faigheann tú na postálacha a chaill tú agus tú as raon, suas leis an 32 deireanach. Glanann atosú nó briseadh cumhachta iad.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "98a57348"
+  },
+  "block.companion.title": {
+    "value": "Cad is compánach ann?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "8a4cbdca"
+  },
+  "block.companion.text": {
+    "value": "Do raidió féin, péireáilte le haip MeshCore thar Bluetooth nó USB. Coinníonn sé do theagmhálaithe agus do chainéil, agus ní sheolann sé teachtaireachtaí ar aghaidh do dhaoine eile.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "c128b179"
+  },
+  "block.observer.title": {
+    "value": "Cad is breathnóir ann?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "e3d2bdb8"
+  },
+  "block.observer.text": {
+    "value": "Nód a thuairiscíonn freisin a gcloiseann sé thar MQTT. Taispeánann gach breathnóir beagán níos mó den mhogalra ar na léarscáileanna agus san anailíseoir.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7a6b44ca"
+  },
+  "block.channel.title": {
+    "value": "Cad is cainéal ann?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "51596fc2"
+  },
+  "block.channel.text": {
+    "value": "Is ainm agus eochair é cainéal. I gcás cainéil haischlibe ar nós #nl, eascraíonn an eochair ón ainm, mar sin tugann an t-ainm céanna an cainéal céanna do chách.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7c326fe4"
+  },
+  "block.region.title": {
+    "value": "Cad is réigiún ann?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "99f6b59c"
+  },
+  "block.region.text": {
+    "value": "Is cód do cheantar é réigiún, neadaithe ón Eoraip síos go dtí do bhaile. Ní sheolann athsheoltóir teachtaireachtaí tuile ar aghaidh ach do na réigiúin atá aige.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "91dde8b6"
+  },
+  "block.preset.title": {
+    "value": "Cad is réamhshocrú raidió ann?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "666134c1"
+  },
+  "block.preset.text": {
+    "value": "Minicíocht, bandaleithead, fachtóir scaipthe agus ráta códaithe le chéile. Ní chloiseann dhá nód a chéile ach ar an réamhshocrú céanna. Taispeánann an leathanach socruithe an ceann a úsáideann do cheantar.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "e95ec6db"
+  },
+  "block.advert.title": {
+    "value": "Cad is fógra ann?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "cfa70faf"
+  },
+  "block.advert.text": {
+    "value": "Paicéad sínithe le hainm agus eochair nóid agus, má roghnaigh a úinéir é, a shuíomh. Feictear nód i do theagmhálaithe agus ar na léarscáileanna nuair a shroich ceann dá fhógraí thú.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "59fd7c92"
+  },
+  "block.flood.title": {
+    "value": "Cad is tuile ann?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "fd4a2010"
+  },
+  "block.flood.text": {
+    "value": "Teachtaireacht a sheolann gach athsheoltóir ar aghaidh uair amháin. Scaiptear an chéad teachtaireacht dhíreach agus gach teachtaireacht chainéil mar thuile. Leanann teachtaireachtaí díreacha níos déanaí an bealach a d'aimsigh an chéad cheann.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "d55910a6"
+  },
+  "block.help.title": {
+    "value": "Rud éigin nach n-oibríonn?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "6e8dc927"
+  },
+  "block.help.text": {
+    "value": "Gan nóid, teachtaireachtaí caillte, Bluetooth, an léarscáil nó an splancaire: tá leathanach ag gach fadhb leis an gcúis agus an réiteach.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "cdb6fc70"
+  },
   "in_country.at": {
     "value": "san Ostair",
     "_ai": true,
@@ -5405,6 +5567,18 @@
     "_seeded": "2026-11-02",
     "_source": "2b7ffced"
   },
+  "guides_card_support_title": {
+    "value": "Réitigh fadhb",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7a0dcd5a"
+  },
+  "guides_card_support_desc": {
+    "value": "Gan nóid, teachtaireachtaí caillte, Bluetooth, an léarscáil nó an splancaire: an chúis agus an réiteach.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "23c9d6dc"
+  },
   "ch_count_one": {
     "value": "1 chainéal a cloiseadh in {country}.",
     "_ai": true,
@@ -6592,6 +6766,18 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "e6dbc0b0"
+  },
+  "menu_support": {
+    "value": "Réitigh fadhb",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7a0dcd5a"
+  },
+  "menu_support_sub": {
+    "value": "An chúis agus an réiteach, de réir fadhbanna",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "a2b02b6f"
   },
   "menu_fw_console": {
     "value": "Consól sraitheach",

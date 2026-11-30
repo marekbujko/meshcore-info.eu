@@ -161,6 +161,48 @@
     "_seeded": "2026-11-30",
     "_source": "c9b8cb68"
   },
+  "meta_title.support": {
+    "value": "Odpravi težave z MeshCore",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "2c54394c"
+  },
+  "meta_title.support-no-nodes": {
+    "value": "MeshCore ne vidi nobenega vozlišča",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "89f78105"
+  },
+  "meta_title.support-messages": {
+    "value": "Sporočila MeshCore ne prispejo",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "9ad8c3af"
+  },
+  "meta_title.support-bluetooth": {
+    "value": "Aplikacija MeshCore se ne poveže prek Bluetooth",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "19ab9f7b"
+  },
+  "meta_title.support-map": {
+    "value": "Vozlišče MeshCore se ne prikaže na zemljevidu",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "3a4081ac"
+  },
+  "meta_title.support-flasher": {
+    "value": "Spletni flasher MeshCore ne deluje",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "bc2b483c"
+  },
+  "meta_title.support-repeater-hears-nothing": {
+    "value": "Repetitor MeshCore ne sliši ničesar",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "c9f8e18b"
+  },
   "site_description": {
     "value": "Vodnik skupnosti za MeshCore v Evropi: prvi koraki, strojna oprema, lokalne skupine, zemljevidi pokritosti in repetitorji. Nekomercialno in odprtokodno.",
     "_ai": true,
@@ -3911,6 +3953,126 @@
     "_seeded": "2026-11-30",
     "_source": "5d4ddafb"
   },
+  "block.repeater.title": {
+    "value": "Kaj je repetitor?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "4ee5a0e4"
+  },
+  "block.repeater.text": {
+    "value": "Radio na visokem mestu, ki posreduje sporočila za vse okoli sebe. Svojega potrebuješ le tam, kamor mreža še ne seže. Vodnik za repetitorje pokaže, kako ga postaviš, napajaš in nastaviš.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "9e81ea20"
+  },
+  "block.room-server.title": {
+    "value": "Kaj je sobni strežnik?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "6327779b"
+  },
+  "block.room-server.text": {
+    "value": "Majhna oglasna deska v mreži. Ko se prijaviš, dobiš objave, ki si jih zamudil izven dosega, največ zadnjih 32. Ponovni zagon ali izpad elektrike jih izbriše.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "98a57348"
+  },
+  "block.companion.title": {
+    "value": "Kaj je companion?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "8a4cbdca"
+  },
+  "block.companion.text": {
+    "value": "Tvoj lasten radio, seznanjen z aplikacijo MeshCore prek Bluetooth ali USB. Hrani tvoje stike in kanale, sporočil za druge pa ne posreduje.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "c128b179"
+  },
+  "block.observer.title": {
+    "value": "Kaj je opazovalec?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "e3d2bdb8"
+  },
+  "block.observer.text": {
+    "value": "Vozlišče, ki prek MQTT tudi sporoča, kaj sliši. Vsak opazovalec pokaže malo več mreže na zemljevidih in v analizatorju.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7a6b44ca"
+  },
+  "block.channel.title": {
+    "value": "Kaj je kanal?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "51596fc2"
+  },
+  "block.channel.text": {
+    "value": "Kanal je ime in ključ. Pri kanalu z oznako, kot je #nl, ključ izhaja iz imena. Isto ime zato da isti kanal za vse.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7c326fe4"
+  },
+  "block.region.title": {
+    "value": "Kaj je regija?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "99f6b59c"
+  },
+  "block.region.text": {
+    "value": "Regija je oznaka za območje, razvrščena od Evrope do tvojega kraja. Repetitor posreduje sporočila s poplavljanjem le za regije, ki jih ima.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "91dde8b6"
+  },
+  "block.preset.title": {
+    "value": "Kaj je radijska prednastavitev?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "666134c1"
+  },
+  "block.preset.text": {
+    "value": "Frekvenca, pasovna širina, faktor razširitve in stopnja kodiranja skupaj. Dve vozlišči se slišita le na isti prednastavitvi. Stran z nastavitvami pokaže tisto, ki jo uporablja tvoje območje.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "e95ec6db"
+  },
+  "block.advert.title": {
+    "value": "Kaj je najava?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "cfa70faf"
+  },
+  "block.advert.text": {
+    "value": "Podpisan paket z imenom vozlišča, ključem in, če se je lastnik tako odločil, položajem. Vozlišče se pojavi med tvojimi stiki in na zemljevidih, ko te doseže ena od njegovih najav.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "59fd7c92"
+  },
+  "block.flood.title": {
+    "value": "Kaj je poplavljanje?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "fd4a2010"
+  },
+  "block.flood.text": {
+    "value": "Sporočilo, ki ga vsak repetitor posreduje enkrat. Prvo neposredno sporočilo in vsa sporočila v kanalih se širijo s poplavljanjem. Poznejša neposredna sporočila sledijo poti, ki jo je našlo prvo.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "d55910a6"
+  },
+  "block.help.title": {
+    "value": "Nekaj ne deluje?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "6e8dc927"
+  },
+  "block.help.text": {
+    "value": "Ni vozlišč, izgubljena sporočila, Bluetooth, zemljevid ali flasher: vsaka težava ima stran z vzrokom in rešitvijo.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "cdb6fc70"
+  },
   "in_country.at": {
     "value": "v Avstriji",
     "_ai": true,
@@ -5405,6 +5567,18 @@
     "_seeded": "2026-11-02",
     "_source": "2b7ffced"
   },
+  "guides_card_support_title": {
+    "value": "Odpravi težavo",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7a0dcd5a"
+  },
+  "guides_card_support_desc": {
+    "value": "Ni vozlišč, izgubljena sporočila, Bluetooth, zemljevid ali flasher: vzrok in rešitev.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "23c9d6dc"
+  },
   "ch_count_one": {
     "value": "1 kanal, slišan v državi {country}.",
     "_ai": true,
@@ -6592,6 +6766,18 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "e6dbc0b0"
+  },
+  "menu_support": {
+    "value": "Odpravi težavo",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7a0dcd5a"
+  },
+  "menu_support_sub": {
+    "value": "Vzrok in rešitev za vsako težavo",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "a2b02b6f"
   },
   "menu_fw_console": {
     "value": "Serijska konzola",

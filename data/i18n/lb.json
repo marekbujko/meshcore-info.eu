@@ -161,6 +161,48 @@
     "_seeded": "2026-11-30",
     "_source": "c9b8cb68"
   },
+  "meta_title.support": {
+    "value": "MeshCore-Problemer léisen",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "2c54394c"
+  },
+  "meta_title.support-no-nodes": {
+    "value": "MeshCore gesäit keng Nodes",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "89f78105"
+  },
+  "meta_title.support-messages": {
+    "value": "MeshCore-Messagen kommen net un",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "9ad8c3af"
+  },
+  "meta_title.support-bluetooth": {
+    "value": "MeshCore-App verbënnt sech net iwwer Bluetooth",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "19ab9f7b"
+  },
+  "meta_title.support-map": {
+    "value": "MeshCore-Node erschéngt net op der Kaart",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "3a4081ac"
+  },
+  "meta_title.support-flasher": {
+    "value": "MeshCore-Webflasher funktionéiert net",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "bc2b483c"
+  },
+  "meta_title.support-repeater-hears-nothing": {
+    "value": "MeshCore-Repeater héiert näischt",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "c9f8e18b"
+  },
   "site_description": {
     "value": "De Communautéits-Guide fir MeshCore an Europa: éischt Schrëtt, Hardware, lokal Gruppen, Ofdeckungskaarten a Repeateren. Net kommerziell an Open Source.",
     "_ai": true,
@@ -3911,6 +3953,126 @@
     "_seeded": "2026-11-30",
     "_source": "5d4ddafb"
   },
+  "block.repeater.title": {
+    "value": "Wat ass e Repeater?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "4ee5a0e4"
+  },
+  "block.repeater.text": {
+    "value": "E Radio, deen héich steet an d'Messagen fir jiddereen ronderëm weiderginn. Du brauchs nëmmen en eegenen, wou d'Mesh nach net hikënnt. De Repeater-Guide weist, wéi s du een opstells, mat Stroum versuergs an ariichts.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "9e81ea20"
+  },
+  "block.room-server.title": {
+    "value": "Wat ass e Room Server?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "6327779b"
+  },
+  "block.room-server.text": {
+    "value": "E klenge Message-Board op der Mesh. Wann s du dech aloggs, kriss du d'Posts, déi s du ausser Reechwäit verpasst hues, bis zu de leschten 32. E Neistart oder e Stroumausfall läscht se.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "98a57348"
+  },
+  "block.companion.title": {
+    "value": "Wat ass e Companion?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "8a4cbdca"
+  },
+  "block.companion.text": {
+    "value": "Däin eegene Radio, gekoppelt mat der MeshCore-App iwwer Bluetooth oder USB. E späichert deng Kontakter a Kanäl a gëtt keng Messagen fir anerer weider.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "c128b179"
+  },
+  "block.observer.title": {
+    "value": "Wat ass en Observer?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "e3d2bdb8"
+  },
+  "block.observer.text": {
+    "value": "En Node, deen och iwwer MQTT mellt, wat en héiert. All Observer weist e bësse méi vun der Mesh op de Kaarten an am Analyser.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7a6b44ca"
+  },
+  "block.channel.title": {
+    "value": "Wat ass e Kanal?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "51596fc2"
+  },
+  "block.channel.text": {
+    "value": "E Kanal ass en Numm an e Schlëssel. Bei engem Hashtag-Kanal wéi #nl ergëtt de Schlëssel sech aus dem Numm. Dee selwechten Numm gëtt also fir jiddereen dee selwechte Kanal.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7c326fe4"
+  },
+  "block.region.title": {
+    "value": "Wat ass eng Regioun?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "99f6b59c"
+  },
+  "block.region.text": {
+    "value": "Eng Regioun ass e Code fir e Gebitt, verschachtelt vun Europa bis op däin Duerf. E Repeater gëtt Flood-Messagen nëmme fir d'Regiounen weider, déi en huet.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "91dde8b6"
+  },
+  "block.preset.title": {
+    "value": "Wat ass e Radio-Preset?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "666134c1"
+  },
+  "block.preset.text": {
+    "value": "Frequenz, Bandbreet, Spreading Factor a Coding Rate zesummen. Zwee Nodes héieren sech nëmmen um selwechte Preset. D'Astellungssäit weist dir deen, deen deng Géigend benotzt.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "e95ec6db"
+  },
+  "block.advert.title": {
+    "value": "Wat ass en Advert?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "cfa70faf"
+  },
+  "block.advert.text": {
+    "value": "E signéiert Paket mam Numm an dem Schlëssel vun engem Node an, wann säi Besëtzer et wollt, senger Positioun. En Node erschéngt an denge Kontakter an op de Kaarten, soubal ee vu sengen Adverts dech erreecht huet.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "59fd7c92"
+  },
+  "block.flood.title": {
+    "value": "Wat ass e Flood?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "fd4a2010"
+  },
+  "block.flood.text": {
+    "value": "E Message, deen all Repeater eemol weidergëtt. Eng éischt Direktmessage an all Kanal-Message ginn als Flood eraus. Spéider Direktmessagen huelen de Wee, deen déi éischt fonnt huet.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "d55910a6"
+  },
+  "block.help.title": {
+    "value": "Funktionéiert eppes net?",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "6e8dc927"
+  },
+  "block.help.text": {
+    "value": "Keng Nodes, verluere Messagen, Bluetooth, d'Kaart oder de Flasher: fir all Problem gëtt et eng Säit mat der Ursaach an der Léisung.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "cdb6fc70"
+  },
   "in_country.at": {
     "value": "an Éisträich",
     "_ai": true,
@@ -5405,6 +5567,18 @@
     "_seeded": "2026-11-02",
     "_source": "2b7ffced"
   },
+  "guides_card_support_title": {
+    "value": "E Problem léisen",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7a0dcd5a"
+  },
+  "guides_card_support_desc": {
+    "value": "Keng Nodes, verluere Messagen, Bluetooth, d'Kaart oder de Flasher: d'Ursaach an d'Léisung.",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "23c9d6dc"
+  },
   "ch_count_one": {
     "value": "1 Kanal héieren a(n) {country}.",
     "_ai": true,
@@ -6592,6 +6766,18 @@
     "_ai": true,
     "_seeded": "2026-11-02",
     "_source": "e6dbc0b0"
+  },
+  "menu_support": {
+    "value": "E Problem léisen",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "7a0dcd5a"
+  },
+  "menu_support_sub": {
+    "value": "D'Ursaach an d'Léisung, pro Problem",
+    "_ai": true,
+    "_seeded": "2026-11-30",
+    "_source": "a2b02b6f"
   },
   "menu_fw_console": {
     "value": "Seriell Konsol",
