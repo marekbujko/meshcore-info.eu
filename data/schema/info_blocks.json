@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "data/info_blocks.yaml: the info blocks other sites read",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "path"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[a-z]+(-[a-z]+)*$"
+      },
+      "path": {
+        "type": "string",
+        "pattern": "^[a-z0-9-]+(/[a-z0-9-]+)*(#[a-z0-9-]+)?$"
+      }
+    },
+    "additionalProperties": false
+  }
+}

@@ -1,0 +1,36 @@
+# Info blocks: a short explanation per topic, published per language at /blocks/<lang>.json for other MeshCore
+# sites to show where the topic comes up (the MeshCore Analyzer shows the repeater block on a repeater's page).
+# The title and text are strings in data/i18n/en.json, block.<id>.title and block.<id>.text, translated like any
+# string; path is the page that explains more, by site path without a language, with an optional anchor.
+# An id is a contract with the sites that read it: it stays once it is out (tests/info_blocks.lock), so point it
+# at the nearest page instead of removing it.
+
+- id: repeater
+  path: repeater-guide
+
+- id: room-server
+  path: "about#roles"
+
+- id: companion
+  path: get-started
+
+- id: observer
+  path: guides/mqtt
+
+- id: channel
+  path: guides/channels
+
+- id: region
+  path: "guides/settings#traffic"
+
+- id: preset
+  path: guides/settings
+
+- id: advert
+  path: "about#routing"
+
+- id: flood
+  path: "about#routing"
+
+- id: help
+  path: support
