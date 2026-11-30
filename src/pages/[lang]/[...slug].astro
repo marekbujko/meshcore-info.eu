@@ -4,7 +4,7 @@
 // menu label in every language.
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
-import { PARAMS, t } from '../../lib/site.mjs';
+import { PARAMS, t, ownString, hasString } from '../../lib/site.mjs';
 import { allPages, translationsOf, translationState, isPorted, newsFor } from '../../lib/pages.mjs';
 import { PLANNED } from '../../lib/shell.mjs';
 import { LANG_KEYS } from '../../lib/site.mjs';
@@ -41,6 +41,16 @@ const dateOf = (date, l) => new Intl.DateTimeFormat(l === 'en' ? 'en-GB' : l, { 
 const iso = (date) => date.toISOString().slice(0, 10);
 // A title with the site name in it keeps the name on one line.
 const SITE = 'meshcore-info.eu';
+// The title in the head and in search results. A page with a search title (the string meta_title.<page>: the
+// words people search for, MeshCore among them) shows it with the site name after it while the whole stays within
+// the 60 characters a search result shows; any other page shows its heading and the site name. A language that
+// has not translated the string yet keeps that heading, so a search title never shows in another language.
+const TITLE_MAX = 60;
+const metaTitle = (slug, lang) => {
+  const key = `meta_title.${slug ? slug.replace(/\//g, '-') : 'home'}`;
+  return hasString(key) ? ownString(lang, key) : null;
+};
+const headTitle = (text) => (`${text} | ${SITE}`.length <= TITLE_MAX ? `${text} | ${SITE}` : text);
 // The eyebrow is set in capitals, which turns 500 mW into 500 MW: units keep their case.
 const UNIT = /\b(mW|[kMG]Hz|dB[mid]?)\b/;
 // The breadcrumb for the structured data: the home, each parent page that exists in this language, the page.
@@ -72,7 +82,8 @@ if (planned) {
   // English pages are edited in this repository, translations in the translations repository.
   const repo = lang === 'en' ? `${PARAMS.repo}/edit/${PARAMS.repoBranch}` : `${PARAMS.i18nRepo}/edit/${PARAMS.i18nRepoBranch || 'main'}`;
   editUrl = `${repo}/content/${lang}/${entry.filePath.split('/').slice(2).join('/')}`;
-  title = slug ? `${d.title} | meshcore-info.eu` : `${t(lang, 'site_tagline')} | meshcore-info.eu`;
+  const meta = metaTitle(slug, lang);
+  title = meta ? headTitle(meta) : `${slug ? d.title : t(lang, 'site_tagline')} | ${SITE}`;
   // A page that opens with a picture behind its title, as the home does.
   hero = HEROES[slug] || null;
 }

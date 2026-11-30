@@ -2,7 +2,7 @@
 title: "Find channels"
 layout: channels
 lead: "Find the channels people near you use, and join them. Pick your country, see which channels are active, and add one in the MeshCore app."
-description: "The MeshCore channels heard in your country, from the MeshCore Analyzer, with the key of every #channel."
+description: "The MeshCore channels heard in your country, from the MeshCore Analyzer, with the key of every #channel and how to add one in the app."
 ---
 
 A channel is a group chat on the mesh. A channel whose name starts with #

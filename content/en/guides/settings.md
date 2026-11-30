@@ -2,7 +2,7 @@
 title: "Recommended settings"
 layout: settings
 lead: "The radio preset your area uses, and the settings your neighbours changed. Pick your country, set the preset and copy the commands."
-description: "The MeshCore radio preset per area in Europe, and the repeater and companion settings local groups changed from the defaults, with the commands."
+description: "The MeshCore radio preset per area in Europe, its regions, and the repeater and companion settings local groups changed, with the commands."
 ---
 
 Each area below uses its own radio preset, or changes a few of MeshCore's

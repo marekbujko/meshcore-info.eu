@@ -2,7 +2,7 @@
 title: "Coverage maps"
 layout: map
 lead: "See where the mesh reaches, where nodes are and how messages travel. Communities across Europe run these maps."
-description: "Live MeshCore maps, coverage maps and packet analysers for Europe and individual countries."
+description: "Live MeshCore maps, coverage maps and packet analysers for Europe and per country: see the nodes near you and where the mesh reaches."
 ---
 
 A node appears on these maps when its owner publishes it, or when an

@@ -1,7 +1,7 @@
 ---
 title: "What is MeshCore?"
 lead: "MeshCore sends text messages by radio, from node to node. It works without the internet or a subscription."
-description: "What MeshCore is and is not: node kinds, routing, encryption and the 868 MHz band."
+description: "MeshCore sends text messages by LoRa radio, node to node, without the internet or a subscription. Node kinds, routing, encryption and the 868 MHz band."
 eyebrow: "MeshCore v1.18.0"
 ---
 
