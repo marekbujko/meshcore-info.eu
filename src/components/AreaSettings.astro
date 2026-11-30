@@ -5,21 +5,21 @@
 // (web/js/area-pick.js shows the picked one, open). Inside .prose, so web/js/copy.js gives every command block a
 // copy button.
 import { t, PARAMS, loadData } from '../lib/site.mjs';
+import { usbText, usbCommands } from '../lib/area-settings.mjs';
 import map from '../data/europe-map.json';
 import UsbBlock from './UsbBlock.astro';
 import RegionTree from './RegionTree.astro';
 import ShortLink from './ShortLink.astro';
-import { COVERED, areaName, countryName } from '../lib/short-links.mjs';
-import RegionBaseline from './RegionBaseline.astro';
-import PresetList from './PresetList.astro';
+import { COVERED, countryName } from '../lib/short-links.mjs';
+import CountryAreas from './CountryAreas.astro';
 
 const { lang } = Astro.props;
 const presets = Object.fromEntries(loadData('presets').map((p) => [p.id, p]));
 const areas = loadData('areas');
-const baselines = loadData('region_baselines');
-// The local groups the areas and baselines point to by id, for their name and their entry on Local groups.
-const groups = Object.fromEntries(loadData('communities').map((c) => [c.id, c]));
 const country = (cc) => t(lang, `country_${cc.toLowerCase()}`);
+// The country's own page, with its channels, groups and meetings too.
+const countryHref = (cc) => `/${lang}/country/${cc.toLowerCase()}/`;
+const countryLink = (cc) => t(lang, 'country_page_link').replace('{in_country}', t(lang, `in_country.${cc.toLowerCase()}`));
 const countries = [...new Set(areas.map((a) => a.country))].sort((a, b) => country(a).localeCompare(country(b)));
 const fallback = presets['eu-uk-narrow'];
 const otherPresets = Object.values(presets).filter((p) => p.other);
@@ -36,20 +36,10 @@ const target = (cc) => {
   if (others.includes(cc)) return { href: `#area-${cc.toLowerCase()}`, preset: fallback.name, kind: 'eu' };
   return null;
 };
-const DEVICES = ['repeater', 'companion'];
-// The commands the USB block sends for an area: the preset, then the repeater's changes.
-const usbCommands = (p, a) => [`set radio ${p.frequency},${p.bandwidth},${p.spreading_factor},${p.coding_rate}`,
-  ...((a && a.changes) || []).filter((c) => c.device === 'repeater' && c.commands).flatMap((c) => c.commands)];
-const u = (k) => t(lang, `usb_${k}`);
-// A command split into text and the values to fill in (YOUR_PROVINCE), each editable in place.
-const parts = (line) => line.split(/(YOUR_[A-Z]+)/).filter(Boolean);
 // Dates written in full.
 const dateOf = (iso) => new Intl.DateTimeFormat(lang === 'en' ? 'en-GB' : lang, { dateStyle: 'long' }).format(new Date(`${iso}T00:00:00Z`));
 ---
-<div class="prose area-settings" data-usb-text
-  data-idle={u('status_idle')} data-connected={u('status_connected')} data-busy={u('status_busy')} data-fill={u('status_fill')}
-  data-reading={u('status_reading')} data-review={u('status_review')} data-sent={u('status_sent')} data-sent_errors={u('status_sent_errors')}
-  data-rebooted={u('status_rebooted')} data-no_answer={u('no_answer')}>
+<div class="prose area-settings" {...usbText(lang)}>
   <form class="filters" data-area-pick hidden>
     <div class="filters-row">
       <label>{t(lang, 'area_country_label')}
@@ -84,48 +74,8 @@ const dateOf = (iso) => new Intl.DateTimeFormat(lang === 'en' ? 'en-GB' : lang, 
         return <h2><span class="cc mono" aria-hidden="true">{cc}</span> {country(cc)} <a class="anchor" href={single ? `#area-${own[0].id}` : `#country-${cc.toLowerCase()}`} aria-label={`${t(lang, 'area_link')}: ${country(cc)}`}>#</a></h2>;
       })()}
       <ShortLink lang={lang} name={countryName(cc)} />
-      {areas.filter((a) => a.country === cc).map((a) => {
-        const p = presets[a.preset];
-        // An area on 2 presets shows them side by side, each with its own USB block.
-        const also = a.also_preset && presets[a.also_preset];
-        return (
-          <section class="area" id={`area-${a.id}`}>
-            {a.name !== country(cc) ? <h3>{a.name} <a class="anchor" href={`#area-${a.id}`} aria-label={`${t(lang, 'area_link')}: ${a.name}`}>#</a></h3>
-              : areas.filter((x) => x.country === cc).length > 1 && <h3>{a.name} <a class="anchor" href={`#area-${a.id}`} aria-label={`${t(lang, 'area_link')}: ${a.name}`}>#</a></h3>}
-            {areaName(a) && <ShortLink lang={lang} name={areaName(a)} />}
-            {also ? (
-              <div class="area-presets">
-                {[p, also].map((x) => <div><PresetList lang={lang} preset={x} /><UsbBlock lang={lang} commands={usbCommands(x, a)} /></div>)}
-              </div>
-            ) : <PresetList lang={lang} preset={p} firmware={a.firmware} />}
-            {a.note_key && <p>{t(lang, a.note_key)}</p>}
-            <RegionTree lang={lang} area={a} />
-            {a.changes && (
-              <Fragment>
-                <h4>{t(lang, 'area_changes')}</h4>
-                {DEVICES.filter((dev) => a.changes.some((c) => c.device === dev)).map((dev) => (
-                  <Fragment>
-                    <h5>{t(lang, `area_device_${dev}`)}</h5>
-                    <ul class="area-changes">{a.changes.filter((c) => c.device === dev).map((c) => (
-                      <li><p>{t(lang, c.key)}</p>{c.commands && <Fragment>
-                        {c.commands.some((l) => /YOUR_/.test(l)) && <p class="ph-hint">{t(lang, 'area_ph_hint')}</p>}
-                        <pre>{c.commands.map((line, i) => <Fragment>{i > 0 && '\n'}{parts(line).map((x) => /^YOUR_/.test(x)
-                          ? <span class="ph" data-ph={x} contenteditable="plaintext-only" spellcheck="false" role="textbox" aria-label={t(lang, `area_ph_${x.slice(5).toLowerCase()}`)}>{x}</span>
-                          : x)}</Fragment>)}</pre>
-                      </Fragment>}</li>
-                    ))}</ul>
-                  </Fragment>
-                ))}
-              </Fragment>
-            )}
-            {!also && <UsbBlock lang={lang} commands={usbCommands(p, a)} />}
-            <p class="meta">{a.group
-              ? <Fragment>{`${t(lang, 'area_source_group')} `}<a href={`/${lang}/community/#community-${a.group}`}>{groups[a.group].name}</a>: <a href={a.source}>{t(lang, 'area_source_link')}</a></Fragment>
-              : <a href={a.source}>{t(lang, 'area_source_preset')}</a>}, {t(lang, 'area_checked')} <time datetime={a.last_checked}>{dateOf(a.last_checked)}</time></p>
-          </section>
-        );
-      })}
-      {baselines.filter((b) => b.country === cc).map((b) => <RegionBaseline lang={lang} baseline={b} group={groups[b.group]} />)}
+      <p><a href={countryHref(cc)}>{countryLink(cc)}</a></p>
+      <CountryAreas lang={lang} cc={cc} />
     </section>
   ))}
   <section class="country" id="eu-uk" data-one={t(lang, 'area_country_eu').replace('{preset}', fallback.name)}>
@@ -144,6 +94,7 @@ const dateOf = (iso) => new Intl.DateTimeFormat(lang === 'en' ? 'en-GB' : lang, 
       <li id={`area-${cc.toLowerCase()}`}>
         <details>
           <summary><span class="cc mono" aria-hidden="true">{cc}</span> {country(cc)} <a class="anchor" href={`#area-${cc.toLowerCase()}`} aria-label={`${t(lang, 'area_link')}: ${country(cc)}`}>#</a></summary>
+          <p><a href={countryHref(cc)}>{countryLink(cc)}</a></p>
           <RegionTree lang={lang} area={{ id: cc.toLowerCase(), country: cc }} />
         </details>
       </li>

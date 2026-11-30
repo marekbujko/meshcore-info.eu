@@ -1,0 +1,68 @@
+---
+// One country's areas on the recommended settings and on the country page: per area its radio preset, its
+// regions, the settings its local group changed from MeshCore's defaults with the commands and a USB block, and
+// the source. Then the country's region baselines. Inside an element with usbText(lang) and .prose, so
+// web/js/usb-settings.js and web/js/copy.js find the USB blocks and the command blocks.
+import { t, loadData } from '../lib/site.mjs';
+import { usbCommands } from '../lib/area-settings.mjs';
+import { areaName } from '../lib/short-links.mjs';
+import UsbBlock from './UsbBlock.astro';
+import RegionTree from './RegionTree.astro';
+import ShortLink from './ShortLink.astro';
+import RegionBaseline from './RegionBaseline.astro';
+import PresetList from './PresetList.astro';
+
+const { lang, cc } = Astro.props;
+const presets = Object.fromEntries(loadData('presets').map((p) => [p.id, p]));
+const areas = loadData('areas');
+const baselines = loadData('region_baselines');
+const groups = Object.fromEntries(loadData('communities').map((c) => [c.id, c]));
+const country = (x) => t(lang, `country_${x.toLowerCase()}`);
+const DEVICES = ['repeater', 'companion'];
+// A command split into text and the values to fill in (YOUR_PROVINCE), each editable in place.
+const parts = (line) => line.split(/(YOUR_[A-Z]+)/).filter(Boolean);
+// Dates written in full.
+const dateOf = (iso) => new Intl.DateTimeFormat(lang === 'en' ? 'en-GB' : lang, { dateStyle: 'long' }).format(new Date(`${iso}T00:00:00Z`));
+---
+{areas.filter((a) => a.country === cc).map((a) => {
+  const p = presets[a.preset];
+  // An area on 2 presets shows them side by side, each with its own USB block.
+  const also = a.also_preset && presets[a.also_preset];
+  return (
+    <section class="area" id={`area-${a.id}`}>
+      {a.name !== country(cc) ? <h3>{a.name} <a class="anchor" href={`#area-${a.id}`} aria-label={`${t(lang, 'area_link')}: ${a.name}`}>#</a></h3>
+        : areas.filter((x) => x.country === cc).length > 1 && <h3>{a.name} <a class="anchor" href={`#area-${a.id}`} aria-label={`${t(lang, 'area_link')}: ${a.name}`}>#</a></h3>}
+      {areaName(a) && <ShortLink lang={lang} name={areaName(a)} />}
+      {also ? (
+        <div class="area-presets">
+          {[p, also].map((x) => <div><PresetList lang={lang} preset={x} /><UsbBlock lang={lang} commands={usbCommands(x, a)} /></div>)}
+        </div>
+      ) : <PresetList lang={lang} preset={p} firmware={a.firmware} />}
+      {a.note_key && <p>{t(lang, a.note_key)}</p>}
+      <RegionTree lang={lang} area={a} />
+      {a.changes && (
+        <Fragment>
+          <h4>{t(lang, 'area_changes')}</h4>
+          {DEVICES.filter((dev) => a.changes.some((c) => c.device === dev)).map((dev) => (
+            <Fragment>
+              <h5>{t(lang, `area_device_${dev}`)}</h5>
+              <ul class="area-changes">{a.changes.filter((c) => c.device === dev).map((c) => (
+                <li><p>{t(lang, c.key)}</p>{c.commands && <Fragment>
+                  {c.commands.some((l) => /YOUR_/.test(l)) && <p class="ph-hint">{t(lang, 'area_ph_hint')}</p>}
+                  <pre>{c.commands.map((line, i) => <Fragment>{i > 0 && '\n'}{parts(line).map((x) => /^YOUR_/.test(x)
+                    ? <span class="ph" data-ph={x} contenteditable="plaintext-only" spellcheck="false" role="textbox" aria-label={t(lang, `area_ph_${x.slice(5).toLowerCase()}`)}>{x}</span>
+                    : x)}</Fragment>)}</pre>
+                </Fragment>}</li>
+              ))}</ul>
+            </Fragment>
+          ))}
+        </Fragment>
+      )}
+      {!also && <UsbBlock lang={lang} commands={usbCommands(p, a)} />}
+      <p class="meta">{a.group
+        ? <Fragment>{`${t(lang, 'area_source_group')} `}<a href={`/${lang}/community/#community-${a.group}`}>{groups[a.group].name}</a>: <a href={a.source}>{t(lang, 'area_source_link')}</a></Fragment>
+        : <a href={a.source}>{t(lang, 'area_source_preset')}</a>}, {t(lang, 'area_checked')} <time datetime={a.last_checked}>{dateOf(a.last_checked)}</time></p>
+    </section>
+  );
+})}
+{baselines.filter((b) => b.country === cc).map((b) => <RegionBaseline lang={lang} baseline={b} group={groups[b.group]} />)}

@@ -1,11 +1,12 @@
 ---
 // Every page at its address without a language (/press-kit/, /blog/welcome/): a language picker that sends the
 // visitor to the page in their language, so a link shared without /en/ still lands. It offers the languages the
-// page exists in; a menu page without content yet exists in every language.
+// page exists in; a menu page without content yet and a country page exist in every language.
 import Picker from '../components/Picker.astro';
 import { allPages, translationsOf } from '../lib/pages.mjs';
 import { PLANNED } from '../lib/shell.mjs';
-import { LANG_KEYS } from '../lib/site.mjs';
+import { LANG_KEYS, t } from '../lib/site.mjs';
+import { countryPages, countryPath } from '../lib/countries.mjs';
 
 export async function getStaticPaths() {
   const pages = await allPages();
@@ -16,6 +17,12 @@ export async function getStaticPaths() {
       return { params: { slug }, props: { langs: translationsOf(pages, slug), title: en && `${en.entry.data.title} | meshcore-info.eu`, description: en?.entry.data.description } };
     }),
     ...PLANNED.filter((p) => !slugs.includes(p.path)).map((p) => ({ params: { slug: p.path }, props: { langs: LANG_KEYS } })),
+    // The country pages, which exist in every language.
+    ...countryPages().map((cc) => {
+      const country = t('en', `country_${cc.toLowerCase()}`);
+      return { params: { slug: countryPath(cc) }, props: { langs: LANG_KEYS, title: `${t('en', 'country_title').replace('{in_country}', t('en', `in_country.${cc.toLowerCase()}`))} | meshcore-info.eu`,
+        description: t('en', 'country_description').replace('{country}', country) } };
+    }),
   ];
 }
 

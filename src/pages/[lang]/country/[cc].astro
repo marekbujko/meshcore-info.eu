@@ -1,0 +1,114 @@
+---
+// A page per country: MeshCore in <country>. The radio preset and the settings its local groups changed (the
+// same block as on Recommended settings), the channels heard there, the local groups, the maps and the meetings.
+import Base from '../../../layouts/Base.astro';
+import CountryAreas from '../../../components/CountryAreas.astro';
+import PresetList from '../../../components/PresetList.astro';
+import RegionTree from '../../../components/RegionTree.astro';
+import UsbBlock from '../../../components/UsbBlock.astro';
+import ShortLink from '../../../components/ShortLink.astro';
+import ChannelBrowser from '../../../components/ChannelBrowser.astro';
+import CommunityCard from '../../../components/CommunityCard.astro';
+import MapCard from '../../../components/MapCard.astro';
+import MeetingRow from '../../../components/MeetingRow.astro';
+import { LANG_KEYS, PARAMS, t, loadData, contentFile } from '../../../lib/site.mjs';
+import { usbText, usbCommands } from '../../../lib/area-settings.mjs';
+import { countryPages, countryPath } from '../../../lib/countries.mjs';
+import { COVERED, countryName } from '../../../lib/short-links.mjs';
+import { upcoming, meetingsPage } from '../../../lib/meetings.mjs';
+
+export function getStaticPaths() {
+  return LANG_KEYS.flatMap((lang) => countryPages().map((cc) => ({ params: { lang, cc: cc.toLowerCase() } })));
+}
+
+const { lang } = Astro.params;
+const cc = Astro.params.cc.toUpperCase();
+const SITE = 'meshcore-info.eu';
+const name = t(lang, `country_${cc.toLowerCase()}`);
+const fill = (key, extra = {}) => Object.entries({ country: name, in_country: t(lang, `in_country.${cc.toLowerCase()}`), ...extra }).reduce((s, [k, v]) => s.replaceAll(`{${k}}`, v), t(lang, key));
+// A sentence with a {link} in it, as text before, the link and text after.
+const withLink = (key, href, label) => {
+  const [before, after = ''] = fill(key).split('{link}');
+  return { before, href, label, after };
+};
+// A page on the site in this language, or in English until it is translated.
+const pageHref = (path) => `/${contentFile(lang, path) ? lang : 'en'}/${path}/`;
+
+const presets = Object.fromEntries(loadData('presets').map((p) => [p.id, p]));
+const fallback = presets['eu-uk-narrow'];
+const hasAreas = loadData('areas').some((a) => a.country === cc);
+const onFallback = !hasAreas && COVERED.includes(cc);
+const groups = loadData('communities').filter((c) => c.country.toUpperCase() === cc).sort((a, b) => a.name.localeCompare(b.name));
+const maps = loadData('maps');
+const ownMaps = maps.filter((m) => m.country && m.country.toUpperCase() === cc);
+const europeMaps = maps.filter((m) => m.scope === 'europe');
+const meetings = upcoming().filter(({ meeting }) => meeting.country.toUpperCase() === cc);
+
+const title = fill('country_title');
+const metaTitle = fill('country_meta_title');
+const headTitle = `${metaTitle} | ${SITE}`.length <= 60 ? `${metaTitle} | ${SITE}` : metaTitle;
+const path = countryPath(cc);
+const crumbs = [{ name: SITE, path: '' }, { name: title, path }];
+const settingsLink = withLink('country_settings_compare', pageHref('guides/settings'), t(lang, 'menu_guide_settings'));
+---
+<Base lang={lang} title={headTitle} description={fill('country_description')} path={path} langs={LANG_KEYS} name={title} crumbs={crumbs}>
+  <article class="article article-wide country-page">
+    <header class="page-head">
+      <div class="eyebrow"><span class="cc mono">{cc}</span></div>
+      <h1>{title}</h1>
+      <ShortLink lang={lang} name={countryName(cc)} />
+      <p class="lead">{fill('country_lead')}</p>
+    </header>
+
+    <section id="settings">
+      <h2>{t(lang, 'country_settings_title')}</h2>
+      <div class="prose area-settings" {...usbText(lang)}>
+        {hasAreas && <CountryAreas lang={lang} cc={cc} />}
+        {onFallback && (
+          <Fragment>
+            <p>{fill('area_country_eu', { preset: fallback.name })}</p>
+            <PresetList lang={lang} preset={fallback} />
+            <RegionTree lang={lang} area={{ id: cc.toLowerCase(), country: cc }} />
+            <UsbBlock lang={lang} commands={usbCommands(fallback, null)} />
+          </Fragment>
+        )}
+        {!hasAreas && !onFallback && (() => {
+          const l = withLink('country_settings_none', `${pageHref('guides/settings')}#add-area`, t(lang, 'country_settings_none_link'));
+          return <p>{l.before}<a href={l.href}>{l.label}</a>{l.after}</p>;
+        })()}
+        <p class="meta">{settingsLink.before}<a href={settingsLink.href}>{settingsLink.label}</a>{settingsLink.after}</p>
+      </div>
+    </section>
+
+    <section id="channels">
+      <h2>{t(lang, 'country_channels_title')}</h2>
+      <ChannelBrowser lang={lang} country={cc} first={10} />
+    </section>
+
+    <section id="groups">
+      <h2>{t(lang, 'country_groups_title')}</h2>
+      {groups.length ? <ul class="card-grid">{groups.map((c) => <CommunityCard lang={lang} c={c} />)}</ul> : (() => {
+        const l = withLink('country_groups_none', `${PARAMS.repo}/issues/new?template=add-community.yml`, t(lang, 'community_missing_cta'));
+        return <p>{l.before}<a href={l.href}>{l.label}</a>{l.after}</p>;
+      })()}
+    </section>
+
+    <section id="maps">
+      <h2>{t(lang, 'country_maps_title')}</h2>
+      {ownMaps.length > 0 && <ul class="card-grid">{ownMaps.map((m) => <MapCard lang={lang} m={m} />)}</ul>}
+      <h3>{t(lang, 'country_maps_europe')}</h3>
+      <ul class="card-grid">{europeMaps.map((m) => <MapCard lang={lang} m={m} />)}</ul>
+    </section>
+
+    <section id="meetings">
+      <h2>{t(lang, 'country_meetings_title')}</h2>
+      {meetings.length
+        ? <ul class="meeting-list">{meetings.map(({ meeting, next }) => <MeetingRow lang={lang} m={meeting} next={next} />)}</ul>
+        : <p>{fill('country_meetings_none')}</p>}
+      <p><a href={`${meetingsPage(lang)}?feed=${cc}#feed`}>{fill('country_meetings_feed')}</a></p>
+    </section>
+  </article>
+  <script is:inline type="module" src="/js/usb-settings.js"></script>
+  <script is:inline src="/js/regions.js" defer></script>
+  <script is:inline type="module" src="/js/meeting-cards.js"></script>
+</Base>

@@ -2,7 +2,7 @@
 // The data part of a page whose front matter names a layout (devices, community, map, projects), under
 // its Markdown intro, as the Hugo layouts of the same names. The guides hub and the
 // settings guide have no Hugo layout.
-import { t, PARAMS, loadData } from '../lib/site.mjs';
+import { t, PARAMS, loadData, hasString } from '../lib/site.mjs';
 import FilterForm from './FilterForm.astro';
 import DeviceCard from './DeviceCard.astro';
 import CommunityCard from './CommunityCard.astro';
@@ -81,6 +81,7 @@ if (layout === 'projects') projects = [...loadData('projects')].sort(byName);
         <div class="countries" id="countries">{countries.map((cc) => (
           <section class="country" id={`country-${cc.toLowerCase()}`}>
             <h2><span class="cc mono" aria-hidden="true">{cc}</span> {t(lang, `country_${cc.toLowerCase()}`)}</h2>
+            {hasString(`in_country.${cc.toLowerCase()}`) && <p><a href={`/${lang}/country/${cc.toLowerCase()}/`}>{t(lang, 'country_page_link').replace('{in_country}', t(lang, `in_country.${cc.toLowerCase()}`))}</a></p>}
             <ul class="card-grid">{communities.filter((c) => c.country.toUpperCase() === cc).map((c) => <CommunityCard lang={lang} c={c} />)}</ul>
           </section>
         ))}</div>

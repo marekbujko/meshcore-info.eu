@@ -1,6 +1,6 @@
 // The channels guide (/guides/channels/): lists the channels the MeshCore Analyzer heard in the chosen
 // country (GET /api/channels?country=XX), and computes the key of any #name. Only the country code leaves the
-// browser; the key of a typed name is computed here. The list shows the first 50; a button shows the rest.
+// browser; the key of a typed name is computed here. The list shows the first 50 (10 on a country page); a button shows the rest.
 import { keyFor, isHashtag, openChannels, matches } from './channels-core.js';
 
 const API = 'https://meshcore-analyzer.eu/api/channels';
@@ -30,7 +30,7 @@ if (root) {
 
   const form = $('[data-list-form]'), country = $('select[name="country"]'), search = $('input[name="q"]');
   const status = $('[data-status]'), list = $('[data-list]'), more = $('[data-more]');
-  const FIRST = 50;
+  const FIRST = Number(root.getAttribute('data-first')) || 50;
   let channels = [], all = false;
 
   const render = () => {
@@ -74,17 +74,21 @@ if (root) {
   search.addEventListener('input', render);
   more.firstElementChild.addEventListener('click', () => { all = true; render(); });
   form.hidden = false;
+  // A country page opens on its own country.
+  if (country.value) load();
 
-  // The key of any #name, computed here.
+  // The key of any #name, computed here; a country page has no calculator.
   const calc = $('[data-calc]'), name = $('input[name="name"]'), out = $('[data-calc-out]');
-  calc.addEventListener('submit', (e) => e.preventDefault());
-  name.addEventListener('input', async () => {
-    let n = name.value.trim();
-    if (n && !n.startsWith('#')) n = `#${n}`;
-    if (!isHashtag(n)) { out.replaceChildren(); return; }
-    const k = await keyFor(crypto.subtle, n);
-    out.replaceChildren(el('code', null, k), ' ', copyButton(k));
-  });
-  calc.hidden = false;
+  if (calc) {
+    calc.addEventListener('submit', (e) => e.preventDefault());
+    name.addEventListener('input', async () => {
+      let n = name.value.trim();
+      if (n && !n.startsWith('#')) n = `#${n}`;
+      if (!isHashtag(n)) { out.replaceChildren(); return; }
+      const k = await keyFor(crypto.subtle, n);
+      out.replaceChildren(el('code', null, k), ' ', copyButton(k));
+    });
+    calc.hidden = false;
+  }
   $('[data-needs-js]').hidden = true;
 }
