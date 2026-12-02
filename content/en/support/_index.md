@@ -1,8 +1,10 @@
 ---
-title: "Fix a problem"
-lead: "Something on your node does not work? Pick the problem below. Each page starts with the most likely cause and tells you how to check it."
-description: "Fix the common MeshCore problems: no nodes or contacts, messages that do not arrive, Bluetooth, the map, the web flasher and a repeater that hears nothing."
+title: "Help"
+lead: "Something on your node does not work, or you want to do something new with it? Pick the problem or the task below."
+description: "Fix the common MeshCore problems, and do the everyday tasks: add a contact, send a private message, reach and manage a repeater, change your key."
 ---
+
+## Fix a problem {#problems}
 
 These are the problems new node owners run into most. Each page goes from the
 most likely cause to the least likely, and names the button or the command
@@ -20,6 +22,20 @@ that checks it.
   the board, or flashing stops halfway.
 - [Your repeater hears nothing](/support/repeater-hears-nothing/): it is up,
   but no node near it shows in its list.
+
+## How to {#tasks}
+
+Each task takes a few steps, most of them in the app.
+
+- [Add a contact](/support/add-contact/): from an advert or with a QR code.
+- [Send a private message](/support/private-message/): to one contact, end to
+  end encrypted.
+- [Reach a repeater](/support/reach-repeater/): log in over the mesh and check
+  that it answers.
+- [Manage a repeater](/support/manage-repeater/): change its settings over the
+  radio.
+- [Change your key](/support/change-key/): a new prefix for a repeater, or your
+  companion's identity on a new board.
 
 ## Still stuck? {#stuck}
 

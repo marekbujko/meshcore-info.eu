@@ -46,7 +46,8 @@ first and import it afterwards.
 The official MeshCore app is available for Android, iOS, Windows and macOS;
 [meshcore.io](https://meshcore.io) links to every version. There is also a
 web app at [app.meshcore.nz](https://app.meshcore.nz) that runs in Chrome or
-Edge on a computer.
+Edge on a computer. [MeshCore apps](/apps/) lists every version and what it
+costs.
 
 ## 4. Pair your node {#pair}
 

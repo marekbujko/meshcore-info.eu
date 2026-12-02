@@ -11,6 +11,7 @@ import ChannelBrowser from '../../../components/ChannelBrowser.astro';
 import CommunityCard from '../../../components/CommunityCard.astro';
 import MapCard from '../../../components/MapCard.astro';
 import MeetingRow from '../../../components/MeetingRow.astro';
+import HeadingAnchor from '../../../components/HeadingAnchor.astro';
 import { LANG_KEYS, PARAMS, t, loadData, contentFile } from '../../../lib/site.mjs';
 import { usbText, usbCommands } from '../../../lib/area-settings.mjs';
 import { countryPages, countryPath } from '../../../lib/countries.mjs';
@@ -61,7 +62,7 @@ const settingsLink = withLink('country_settings_compare', pageHref('guides/setti
     </header>
 
     <section id="settings">
-      <h2>{t(lang, 'country_settings_title')}</h2>
+      <h2>{t(lang, 'country_settings_title')}<HeadingAnchor lang={lang} id="settings" text={t(lang, 'country_settings_title')} /></h2>
       <div class="prose area-settings" {...usbText(lang)}>
         {hasAreas && <CountryAreas lang={lang} cc={cc} />}
         {onFallback && (
@@ -81,12 +82,12 @@ const settingsLink = withLink('country_settings_compare', pageHref('guides/setti
     </section>
 
     <section id="channels">
-      <h2>{t(lang, 'country_channels_title')}</h2>
+      <h2>{t(lang, 'country_channels_title')}<HeadingAnchor lang={lang} id="channels" text={t(lang, 'country_channels_title')} /></h2>
       <ChannelBrowser lang={lang} country={cc} first={10} />
     </section>
 
     <section id="groups">
-      <h2>{t(lang, 'country_groups_title')}</h2>
+      <h2>{t(lang, 'country_groups_title')}<HeadingAnchor lang={lang} id="groups" text={t(lang, 'country_groups_title')} /></h2>
       {groups.length ? <ul class="card-grid">{groups.map((c) => <CommunityCard lang={lang} c={c} />)}</ul> : (() => {
         const l = withLink('country_groups_none', `${PARAMS.repo}/issues/new?template=add-community.yml`, t(lang, 'community_missing_cta'));
         return <p>{l.before}<a href={l.href}>{l.label}</a>{l.after}</p>;
@@ -94,14 +95,14 @@ const settingsLink = withLink('country_settings_compare', pageHref('guides/setti
     </section>
 
     <section id="maps">
-      <h2>{t(lang, 'country_maps_title')}</h2>
+      <h2>{t(lang, 'country_maps_title')}<HeadingAnchor lang={lang} id="maps" text={t(lang, 'country_maps_title')} /></h2>
       {ownMaps.length > 0 && <ul class="card-grid">{ownMaps.map((m) => <MapCard lang={lang} m={m} />)}</ul>}
-      <h3>{t(lang, 'country_maps_europe')}</h3>
+      <h3 id="maps-europe">{t(lang, 'country_maps_europe')}<HeadingAnchor lang={lang} id="maps-europe" text={t(lang, 'country_maps_europe')} /></h3>
       <ul class="card-grid">{europeMaps.map((m) => <MapCard lang={lang} m={m} />)}</ul>
     </section>
 
     <section id="meetings">
-      <h2>{t(lang, 'country_meetings_title')}</h2>
+      <h2>{t(lang, 'country_meetings_title')}<HeadingAnchor lang={lang} id="meetings" text={t(lang, 'country_meetings_title')} /></h2>
       {meetings.length
         ? <ul class="meeting-list">{meetings.map(({ meeting, next }) => <MeetingRow lang={lang} m={meeting} next={next} />)}</ul>
         : <p>{fill('country_meetings_none')}</p>}

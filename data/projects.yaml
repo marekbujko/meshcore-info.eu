@@ -626,3 +626,20 @@
   desc_key: project.gdfu.desc
   status: active
   last_checked: 2026-11-27
+
+- id: meshcore-fuota
+  name: MeshCore FUOTA
+  category: firmware
+  url: "https://meshcore-fuota.de/"
+  maintainer: marcelverdult
+  desc_key: project.meshcore-fuota.desc
+  status: active
+  last_checked: 2026-12-02
+
+- id: dtis
+  name: DTIS
+  category: network
+  url: "https://www.dtis.io/dtis-meshcore"
+  desc_key: project.dtis.desc
+  status: active
+  last_checked: 2026-12-02

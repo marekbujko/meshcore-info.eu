@@ -79,6 +79,22 @@
           "icon": "play"
         },
         {
+          "id": "apps",
+          "page": "apps",
+          "href": "/apps/",
+          "label": {
+            "nl": "MeshCore-apps",
+            "en": "MeshCore apps",
+            "de": "MeshCore-Apps"
+          },
+          "sub": {
+            "nl": "Voor je telefoon, computer of browser",
+            "en": "For your phone, computer or browser",
+            "de": "Für dein Handy, deinen Computer oder Browser"
+          },
+          "icon": "device"
+        },
+        {
           "id": "fw-flash",
           "page": "fw-flash",
           "href": "/firmware/flasher/",
@@ -99,14 +115,14 @@
           "page": "support",
           "href": "/support/",
           "label": {
-            "nl": "Probleem oplossen",
-            "en": "Fix a problem",
-            "de": "Problem lösen"
+            "nl": "Hulp",
+            "en": "Help",
+            "de": "Hilfe"
           },
           "sub": {
-            "nl": "Oorzaak en oplossing per probleem",
-            "en": "The cause and the fix, per problem",
-            "de": "Ursache und Lösung je Problem"
+            "nl": "Probleem oplossen of uitzoeken hoe het moet",
+            "en": "Fix a problem or find out how",
+            "de": "Problem lösen oder nachlesen, wie es geht"
           },
           "icon": "shield"
         }
@@ -136,6 +152,7 @@
           },
           "items": [
             "get-started",
+            "apps",
             "fw-flash",
             "support"
           ]
@@ -275,6 +292,22 @@
           "icon": "file"
         },
         {
+          "id": "guide-room-server",
+          "page": "guide-room-server",
+          "href": "/guides/room-server/",
+          "label": {
+            "nl": "Room server",
+            "en": "Room server",
+            "de": "Room Server"
+          },
+          "sub": {
+            "nl": "Een prikbord voor je omgeving",
+            "en": "A message board for your area",
+            "de": "Ein Schwarzes Brett für deine Gegend"
+          },
+          "icon": "chat"
+        },
+        {
           "id": "guide-resilient",
           "page": "guide-resilient",
           "href": "/guides/resilient/",
@@ -321,6 +354,7 @@
           "items": [
             "repeater-guide",
             "guide-repeater-checklist",
+            "guide-room-server",
             "guide-resilient"
           ]
         }

@@ -131,8 +131,14 @@ other. Some countries and regions use a variant: your
 - Staying in touch on hikes, at sea and at festivals where the mobile network
   is overloaded or absent.
 - A backup channel for family or neighbours when power or mobile networks
-  fail.
-- A backup for local authorities when their usual networks fail.
+  fail. On 28 April 2025 Spain and Portugal lost power, in some places for
+  up to 20 hours.
+- A backup for local authorities when their usual networks fail. In
+  Amsterdam, [Waag and the city](https://waag.org/en/project/nodenet/)
+  tested this from December 2025 to May 2026, with 30 MeshCore nodes that
+  residents kept at home.
+  In Drenthe, the [safety region and 2 companies](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/) put a
+  repeater on the TV tower at Hoogersmilde to test it.
 - Local chat on radios that people own themselves.
 - Keeping a search and rescue team in touch where there is no mobile network.
   MeshCore SAR, a community app on [Projects](/projects/), adds maps and

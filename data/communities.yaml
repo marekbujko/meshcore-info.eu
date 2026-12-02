@@ -1470,3 +1470,43 @@
   desc_key: community.nl-mesh-twente.desc
   added: 2026-11-12
   last_checked: 2026-11-12
+
+- id: nl-nodenet-amsterdam
+  country: NL
+  region: Amsterdam (Noord-Holland)
+  scope: city
+  location:
+    lat: 52.373
+    lon: 4.892
+    place: Amsterdam
+    source: "https://www.openstreetmap.org/relation/271110"
+    checked: 2026-12-02
+  radius_km: 20
+  name: NodeNet Amsterdam (Waag)
+  links:
+  - type: website
+    url: "https://waag.org/nl/project/nodenet/"
+  languages: [nl]
+  desc_key: community.nl-nodenet-amsterdam.desc
+  added: 2026-12-02
+  last_checked: 2026-12-02
+
+- id: nl-nodenet-rotterdam
+  country: NL
+  region: Rotterdam (Zuid-Holland)
+  scope: city
+  location:
+    lat: 51.924
+    lon: 4.478
+    place: Rotterdam
+    source: "https://www.openstreetmap.org/relation/1411101"
+    checked: 2026-12-02
+  radius_km: 20
+  name: NodeNet010 Rotterdam (Waag)
+  links:
+  - type: website
+    url: "https://waag.org/nl/project/nodenet010/"
+  languages: [nl]
+  desc_key: community.nl-nodenet-rotterdam.desc
+  added: 2026-12-02
+  last_checked: 2026-12-02

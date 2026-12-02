@@ -1,0 +1,8 @@
+---
+// The "#" link after a heading on a data page, the same link rehype-heading-anchors puts after the headings of a
+// Markdown page, so a reader can copy a link to that section. The label names the section for screen readers.
+import { t } from '../lib/site.mjs';
+interface Props { lang: string; id: string; text: string }
+const { lang, id, text } = Astro.props;
+---
+{' '}<a class="anchor" href={`#${id}`} aria-label={`${t(lang, 'heading_link')}: ${text}`}><span aria-hidden="true">#</span></a>

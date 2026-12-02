@@ -37,6 +37,9 @@ milliwatts win back.
 
 - **Go high.** A rooftop, a mast, a tall building or a hill covers far more
   than a window sill. Even a few metres above the surrounding roofs helps.
+  For examples, see the [sites DTIS uses](https://www.dtis.io/locaties) in
+  the Netherlands: 30 repeaters, 10 to 208 m up. In Drenthe, a repeater
+  sits on the [TV tower at Hoogersmilde](https://xsbyte.com/blog/meshcore-noodcommunicatie-bij-stroomuitval/).
 - **Keep the antenna in the clear.** Mount it above roof edges, away from
   metal, gutters and other antennas.
 - **Check the view.** Tools such as [HeyWhatsThat](https://www.heywhatsthat.com/)

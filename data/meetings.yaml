@@ -134,3 +134,18 @@
   timezone: Europe/Berlin
   last_checked: '2026-11-06'
   group: de-ka-mesh
+
+- id: unconference-amsterdam-2027-01
+  group: nl-nodenet-amsterdam
+  link: "https://nextcloud.ams-institute.org/apps/forms/s/pXNQtp224q3cAEQmdMyyC6xR"
+  country: NL
+  name: Unconference Meshcore in Amsterdam
+  join:
+    - kind: in_person
+      place: "Amsterdam"
+      location: { lat: 52.372, lon: 4.900 }
+  languages: [nl]
+  date: 2027-01-28
+  time: "17:00"
+  timezone: Europe/Amsterdam
+  last_checked: 2026-12-02
